@@ -3926,7 +3926,7 @@
       "currentSale": {
         "price": 1815,
         "currency": "JPY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "global_php_v5",
         "historicPrice": 2178,
         "saleStart": "2026-11-29T15:00:00Z",
@@ -3947,6 +3947,20 @@
       "price": 62.88,
       "currency": "MYR",
       "date": "2026-07-07"
+    },
+    "PH": {
+      "price": 712,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 712,
+        "currency": "PHP",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     }
   },
   "medical-lab-science-anime-doctor-love-in-the-public-hospital-switch": {
@@ -40123,7 +40137,16 @@
     "JP": {
       "price": 3294,
       "currency": "JPY",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 3294,
+        "currency": "JPY",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3294,
+        "saleStart": "2026-11-17T15:00:00Z",
+        "saleEnd": "2026-11-30T14:59:59Z"
+      }
     },
     "ZA": {
       "price": 332.15,
@@ -43986,6 +44009,20 @@
       "price": 28,
       "currency": "CHF",
       "date": "2026-11-17"
+    },
+    "HK": {
+      "price": 119,
+      "currency": "HKD",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 119,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     }
   },
   "puzzle-world-bundle-switch": {
@@ -106857,7 +106894,16 @@
     "HK": {
       "price": 46,
       "currency": "HKD",
-      "date": "2026-08-25"
+      "date": "2026-08-25",
+      "currentSale": {
+        "price": 46,
+        "currency": "HKD",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 46,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-14T15:59:59Z"
+      }
     },
     "CH": {
       "price": 37.8,
@@ -113087,7 +113133,16 @@
     "HK": {
       "price": 44,
       "currency": "HKD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 44,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 44,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-20T15:59:59Z"
+      }
     },
     "CH": {
       "price": 8,
@@ -182507,7 +182562,16 @@
     "HK": {
       "price": 239,
       "currency": "HKD",
-      "date": "2026-08-25"
+      "date": "2026-08-25",
+      "currentSale": {
+        "price": 239,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 239,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     },
     "CH": {
       "price": 31.45,
@@ -191103,6 +191167,20 @@
       "price": 1.1,
       "currency": "CHF",
       "date": "2026-10-23"
+    },
+    "PH": {
+      "price": 99,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 99,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-17T15:59:59Z"
+      }
     }
   },
   "highway-zombie-survival-car-apocalypse-switch": {
@@ -194686,7 +194764,16 @@
     "HK": {
       "price": 179,
       "currency": "HKD",
-      "date": "2026-08-11"
+      "date": "2026-08-11",
+      "currentSale": {
+        "price": 179,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 179,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     },
     "CH": {
       "price": 27.96,
@@ -200643,7 +200730,16 @@
     "HK": {
       "price": 140,
       "currency": "HKD",
-      "date": "2026-08-25"
+      "date": "2026-08-25",
+      "currentSale": {
+        "price": 140,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 140,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     },
     "CH": {
       "price": 18.87,
@@ -202167,7 +202263,16 @@
     "JP": {
       "price": 3839,
       "currency": "JPY",
-      "date": "2026-11-29"
+      "date": "2026-11-29",
+      "currentSale": {
+        "price": 3839,
+        "currency": "JPY",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3839,
+        "saleStart": "2026-11-29T15:00:00Z",
+        "saleEnd": "2026-12-21T14:59:59Z"
+      }
     },
     "CH": {
       "price": 29.95,
@@ -202693,7 +202798,16 @@
     "HK": {
       "price": 117,
       "currency": "HKD",
-      "date": "2026-08-25"
+      "date": "2026-08-25",
+      "currentSale": {
+        "price": 117,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 117,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     },
     "CH": {
       "price": 17.97,
@@ -233337,7 +233451,7 @@
       "currentSale": {
         "price": 2079,
         "currency": "JPY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "global_php_v5",
         "historicPrice": 2376,
         "saleStart": "2026-11-29T15:00:00Z",
@@ -233358,6 +233472,20 @@
       "price": 62.4,
       "currency": "MYR",
       "date": "2026-07-07"
+    },
+    "PH": {
+      "price": 647,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 647,
+        "currency": "PHP",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     }
   },
   "godlike-burger-switch": {
@@ -241167,7 +241295,16 @@
     "HK": {
       "price": 67,
       "currency": "HKD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 67,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 67,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-20T15:59:59Z"
+      }
     },
     "CH": {
       "price": 28,
@@ -297077,7 +297214,7 @@
       "currentSale": {
         "price": 1540,
         "currency": "JPY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "global_php_v5",
         "historicPrice": 1760,
         "saleStart": "2026-11-29T15:00:00Z",
@@ -297118,6 +297255,20 @@
       "price": 44.79,
       "currency": "PEN",
       "date": "2026-07-07"
+    },
+    "PH": {
+      "price": 598,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 598,
+        "currency": "PHP",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     }
   },
   "shuten-order-digital-deluxe-edition-switch": {
@@ -310822,7 +310973,16 @@
     "HK": {
       "price": 139,
       "currency": "HKD",
-      "date": "2026-09-06"
+      "date": "2026-09-06",
+      "currentSale": {
+        "price": 191,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 139,
+        "saleStart": "2026-11-22T16:00:00Z",
+        "saleEnd": "2026-12-13T15:59:59Z"
+      }
     },
     "ZA": {
       "price": 337.05,
@@ -311761,30 +311921,12 @@
     "AU": {
       "price": 14.44,
       "currency": "AUD",
-      "date": "2026-11-16",
-      "currentSale": {
-        "price": 14.44,
-        "currency": "AUD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 14.44,
-        "saleStart": "2026-11-16T13:00:00Z",
-        "saleEnd": "2026-12-15T12:59:59Z"
-      }
+      "date": "2026-11-16"
     },
     "NZ": {
       "price": 14.19,
       "currency": "NZD",
-      "date": "2026-11-16",
-      "currentSale": {
-        "price": 14.19,
-        "currency": "NZD",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 14.19,
-        "saleStart": "2026-11-16T11:00:00Z",
-        "saleEnd": "2026-12-15T10:59:59Z"
-      }
+      "date": "2026-11-16"
     },
     "ZA": {
       "price": 175.5,
@@ -311794,44 +311936,17 @@
     "NO": {
       "price": 108,
       "currency": "NOK",
-      "date": "2026-11-17",
-      "currentSale": {
-        "price": 108,
-        "currency": "NOK",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 108,
-        "saleStart": "2026-11-16T23:00:00Z",
-        "saleEnd": "2026-12-15T22:59:59Z"
-      }
+      "date": "2026-11-17"
     },
     "PL": {
       "price": 45.06,
       "currency": "PLN",
-      "date": "2026-11-17",
-      "currentSale": {
-        "price": 45.06,
-        "currency": "PLN",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 45.06,
-        "saleStart": "2026-11-16T23:00:00Z",
-        "saleEnd": "2026-12-15T22:59:59Z"
-      }
+      "date": "2026-11-17"
     },
     "CH": {
       "price": 10.76,
       "currency": "CHF",
-      "date": "2026-11-16",
-      "currentSale": {
-        "price": 10.76,
-        "currency": "CHF",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 10.76,
-        "saleStart": "2026-11-16T23:00:00Z",
-        "saleEnd": "2026-12-15T22:59:59Z"
-      }
+      "date": "2026-11-16"
     }
   },
   "sail-forth-switch": {
@@ -351564,7 +351679,16 @@
     "HK": {
       "price": 39,
       "currency": "HKD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 39,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 39,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-26T15:59:59Z"
+      }
     },
     "AU": {
       "price": 7.5,
@@ -354002,6 +354126,20 @@
       "price": 11.96,
       "currency": "CHF",
       "date": "2026-11-03"
+    },
+    "PH": {
+      "price": 888,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 888,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     }
   },
   "saga-frontier-remastered-switch": {
@@ -356816,7 +356954,16 @@
     "HK": {
       "price": 119,
       "currency": "HKD",
-      "date": "2026-08-11"
+      "date": "2026-08-11",
+      "currentSale": {
+        "price": 119,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 119,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     },
     "CH": {
       "price": 19.16,
@@ -403113,7 +403260,16 @@
     "HK": {
       "price": 47,
       "currency": "HKD",
-      "date": "2026-08-11"
+      "date": "2026-08-11",
+      "currentSale": {
+        "price": 47,
+        "currency": "HKD",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 47,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     },
     "CH": {
       "price": 9.16,
@@ -423401,7 +423557,16 @@
     "HK": {
       "price": 189,
       "currency": "HKD",
-      "date": "2026-09-04"
+      "date": "2026-09-04",
+      "currentSale": {
+        "price": 189,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 189,
+        "saleStart": "2026-11-18T16:00:00Z",
+        "saleEnd": "2026-12-02T15:59:59Z"
+      }
     },
     "AU": {
       "price": 37.5,
@@ -505121,9 +505286,18 @@
   },
   "varlet-digital-dx-edition-switch": {
     "HK": {
-      "price": 454,
+      "price": 389,
       "currency": "HKD",
-      "date": "2026-07-07"
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 389,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 454,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-14T15:59:59Z"
+      }
     },
     "US": {
       "price": 31.99,
@@ -651354,6 +651528,20 @@
       "price": 1.1,
       "currency": "CHF",
       "date": "2026-10-23"
+    },
+    "PH": {
+      "price": 99,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 99,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-17T15:59:59Z"
+      }
     }
   },
   "jack-in-space-switch": {
@@ -681424,6 +681612,20 @@
         "saleStart": "2026-11-21T23:00:00Z",
         "saleEnd": "2026-12-05T22:59:59Z"
       }
+    },
+    "PH": {
+      "price": 199,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 199,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-15T15:59:59Z"
+      }
     }
   },
   "soapy-tales-switch": {
@@ -705718,6 +705920,20 @@
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
       }
+    },
+    "PH": {
+      "price": 171,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 171,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     }
   },
   "samba-de-amigo-party-central-switch": {
@@ -705886,7 +706102,7 @@
       "currentSale": {
         "price": 14.4,
         "currency": "PLN",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "global_php_v5",
         "historicPrice": 19.2,
         "saleStart": "2026-11-29T23:00:00Z",
@@ -705940,6 +706156,20 @@
         "historicPrice": null,
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
+      }
+    },
+    "PH": {
+      "price": 222,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 222,
+        "currency": "PHP",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
       }
     }
   },
@@ -706077,6 +706307,20 @@
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
       }
+    },
+    "PH": {
+      "price": 513,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 513,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     }
   },
   "a-space-for-the-unbound-switch": {
@@ -706115,7 +706359,7 @@
       "currentSale": {
         "price": 1430,
         "currency": "JPY",
-        "status": "matches_low",
+        "status": "not_low",
         "statusRule": "global_php_v5",
         "historicPrice": 1430,
         "saleStart": "2026-11-29T15:00:00Z",
@@ -706212,6 +706456,20 @@
         "historicPrice": null,
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
+      }
+    },
+    "PH": {
+      "price": 570,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 570,
+        "currency": "PHP",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
       }
     }
   },
@@ -706692,6 +706950,20 @@
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
       }
+    },
+    "PH": {
+      "price": 285,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 285,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     }
   },
   "fallen-legion-revenants-switch": {
@@ -706915,6 +707187,20 @@
         "historicPrice": null,
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
+      }
+    },
+    "PH": {
+      "price": 242,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 242,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
       }
     }
   },
@@ -707586,6 +707872,20 @@
         "historicPrice": null,
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
+      }
+    },
+    "PH": {
+      "price": 370,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 370,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
       }
     }
   },
@@ -709668,6 +709968,20 @@
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
       }
+    },
+    "PH": {
+      "price": 56,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 56,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     }
   },
   "disgaea-5-complete-switch": {
@@ -711154,6 +711468,20 @@
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
       }
+    },
+    "PH": {
+      "price": 285,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 285,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     }
   },
   "pureya-switch": {
@@ -711519,6 +711847,20 @@
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
       }
+    },
+    "PH": {
+      "price": 291,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 291,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     }
   },
   "umamusume-pretty-derby-party-dash-switch": {
@@ -711631,7 +711973,16 @@
     "HK": {
       "price": 93,
       "currency": "HKD",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 93,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 93,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     },
     "ZA": {
       "price": 247.5,
@@ -711766,7 +712117,7 @@
       "currentSale": {
         "price": 220,
         "currency": "JPY",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "global_php_v5",
         "historicPrice": 1100,
         "saleStart": "2026-11-29T15:00:00Z",
@@ -711868,6 +712219,20 @@
         "historicPrice": null,
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
+      }
+    },
+    "PH": {
+      "price": 85,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 85,
+        "currency": "PHP",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
       }
     }
   },
@@ -712021,6 +712386,20 @@
         "historicPrice": null,
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
+      }
+    },
+    "PH": {
+      "price": 91,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 91,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
       }
     }
   },
@@ -712235,6 +712614,20 @@
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
       }
+    },
+    "PH": {
+      "price": 239,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 239,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     }
   },
   "varney-lake-switch": {
@@ -712370,6 +712763,20 @@
         "historicPrice": null,
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
+      }
+    },
+    "PH": {
+      "price": 171,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 171,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
       }
     }
   },
@@ -712669,6 +713076,20 @@
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
       }
+    },
+    "PH": {
+      "price": 171,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 171,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     }
   },
   "persona-3-portable-switch": {
@@ -712961,6 +713382,20 @@
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
       }
+    },
+    "PH": {
+      "price": 57,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 57,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     }
   },
   "no-mans-sky-switch": {
@@ -713189,6 +713624,20 @@
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
       }
+    },
+    "PH": {
+      "price": 153,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 153,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     }
   },
   "dungeon-munchies-switch": {
@@ -713319,6 +713768,20 @@
         "historicPrice": null,
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
+      }
+    },
+    "PH": {
+      "price": 389,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 389,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
       }
     }
   },
@@ -713549,9 +714012,18 @@
       "date": "2026-07-14"
     },
     "HK": {
-      "price": 80,
+      "price": 60,
       "currency": "HKD",
-      "date": "2026-07-14"
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 60,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 80,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     },
     "NO": {
       "price": 72,
@@ -713633,6 +714105,20 @@
         "historicPrice": null,
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
+      }
+    },
+    "PH": {
+      "price": 450,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 450,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
       }
     }
   },
@@ -737312,6 +737798,20 @@
       "price": 57.6,
       "currency": "PLN",
       "date": "2026-07-15"
+    },
+    "PH": {
+      "price": 763,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 763,
+        "currency": "PHP",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     }
   },
   "coffee-talk-tokyo-deluxe-edition-switch-2": {
@@ -737349,6 +737849,20 @@
       "price": 49.6,
       "currency": "PEN",
       "date": "2026-07-15"
+    },
+    "PH": {
+      "price": 763,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 763,
+        "currency": "PHP",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     }
   },
   "cottonville-snowy-collection-switch": {
@@ -759697,72 +760211,27 @@
     "AU": {
       "price": 22.5,
       "currency": "AUD",
-      "date": "2026-07-15",
-      "currentSale": {
-        "price": 22.5,
-        "currency": "AUD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 22.5,
-        "saleStart": "2026-11-24T14:00:00Z",
-        "saleEnd": "2026-12-07T12:59:59Z"
-      }
+      "date": "2026-07-15"
     },
     "NZ": {
       "price": 24.75,
       "currency": "NZD",
-      "date": "2026-07-15",
-      "currentSale": {
-        "price": 24.75,
-        "currency": "NZD",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 24.75,
-        "saleStart": "2026-11-24T14:00:00Z",
-        "saleEnd": "2026-12-07T10:59:59Z"
-      }
+      "date": "2026-07-15"
     },
     "NO": {
       "price": 164,
       "currency": "NOK",
-      "date": "2026-07-15",
-      "currentSale": {
-        "price": 164,
-        "currency": "NOK",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 164,
-        "saleStart": "2026-11-24T14:00:00Z",
-        "saleEnd": "2026-12-07T22:59:59Z"
-      }
+      "date": "2026-07-15"
     },
     "PL": {
       "price": 60,
       "currency": "PLN",
-      "date": "2026-07-15",
-      "currentSale": {
-        "price": 60,
-        "currency": "PLN",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 60,
-        "saleStart": "2026-11-24T14:00:00Z",
-        "saleEnd": "2026-12-07T22:59:59Z"
-      }
+      "date": "2026-07-15"
     },
     "CH": {
       "price": 15,
       "currency": "CHF",
-      "date": "2026-10-23",
-      "currentSale": {
-        "price": 15,
-        "currency": "CHF",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 15,
-        "saleStart": "2026-11-24T14:00:00Z",
-        "saleEnd": "2026-12-07T22:59:59Z"
-      }
+      "date": "2026-10-23"
     }
   },
   "speed-factor-switch": {
@@ -782772,6 +783241,20 @@
         "historicPrice": null,
         "saleStart": "2026-11-26T14:00:00Z",
         "saleEnd": "2026-12-17T22:59:59Z"
+      }
+    },
+    "PH": {
+      "price": 99,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 99,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-17T15:59:59Z"
       }
     }
   },
@@ -898674,30 +899157,12 @@
     "AU": {
       "price": 8.11,
       "currency": "AUD",
-      "date": "2026-11-16",
-      "currentSale": {
-        "price": 8.11,
-        "currency": "AUD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 8.11,
-        "saleStart": "2026-11-16T13:00:00Z",
-        "saleEnd": "2026-12-15T12:59:59Z"
-      }
+      "date": "2026-11-16"
     },
     "NZ": {
       "price": 8.59,
       "currency": "NZD",
-      "date": "2026-11-16",
-      "currentSale": {
-        "price": 8.59,
-        "currency": "NZD",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 8.59,
-        "saleStart": "2026-11-16T11:00:00Z",
-        "saleEnd": "2026-12-15T10:59:59Z"
-      }
+      "date": "2026-11-16"
     },
     "ZA": {
       "price": 76.15,
@@ -898707,30 +899172,12 @@
     "NO": {
       "price": 48,
       "currency": "NOK",
-      "date": "2026-07-21",
-      "currentSale": {
-        "price": 48,
-        "currency": "NOK",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 48,
-        "saleStart": "2026-11-16T23:00:00Z",
-        "saleEnd": "2026-12-15T22:59:59Z"
-      }
+      "date": "2026-07-21"
     },
     "PL": {
       "price": 26.76,
       "currency": "PLN",
-      "date": "2026-11-17",
-      "currentSale": {
-        "price": 26.76,
-        "currency": "PLN",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 26.76,
-        "saleStart": "2026-11-16T23:00:00Z",
-        "saleEnd": "2026-12-15T22:59:59Z"
-      }
+      "date": "2026-11-17"
     },
     "US": {
       "price": 7.2,
@@ -898770,16 +899217,7 @@
     "CH": {
       "price": 7.16,
       "currency": "CHF",
-      "date": "2026-11-16",
-      "currentSale": {
-        "price": 7.16,
-        "currency": "CHF",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 7.16,
-        "saleStart": "2026-11-16T23:00:00Z",
-        "saleEnd": "2026-12-15T22:59:59Z"
-      }
+      "date": "2026-11-16"
     }
   },
   "star-wars-pinball-switch": {
@@ -923345,7 +923783,16 @@
     "JP": {
       "price": 1740,
       "currency": "JPY",
-      "date": "2026-11-16"
+      "date": "2026-11-16",
+      "currentSale": {
+        "price": 1740,
+        "currency": "JPY",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 1740,
+        "saleStart": "2026-11-16T15:00:00Z",
+        "saleEnd": "2026-11-30T14:59:59Z"
+      }
     },
     "ZA": {
       "price": 270,
@@ -930929,6 +931376,20 @@
       "price": 35.94,
       "currency": "PEN",
       "date": "2026-10-01"
+    },
+    "PH": {
+      "price": 358,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 358,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     }
   },
   "classic-board-game-bundle-ticket-to-ride-cluedo-mouse-trap-battleship-and-the-game-of-life-2-switch": {
@@ -931310,6 +931771,20 @@
       "price": 32.99,
       "currency": "PEN",
       "date": "2026-10-01"
+    },
+    "PH": {
+      "price": 326,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 326,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     }
   },
   "winter-pack-switch": {
@@ -951606,58 +952081,22 @@
     "AU": {
       "price": 22.97,
       "currency": "AUD",
-      "date": "2026-11-27",
-      "currentSale": {
-        "price": 22.97,
-        "currency": "AUD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 22.97,
-        "saleStart": "2026-11-26T14:00:00Z",
-        "saleEnd": "2026-12-17T12:59:59Z"
-      }
+      "date": "2026-11-27"
     },
     "NO": {
       "price": 150,
       "currency": "NOK",
-      "date": "2026-11-27",
-      "currentSale": {
-        "price": 150,
-        "currency": "NOK",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 150,
-        "saleStart": "2026-11-26T14:00:00Z",
-        "saleEnd": "2026-12-17T22:59:59Z"
-      }
+      "date": "2026-11-27"
     },
     "PL": {
       "price": 54.5,
       "currency": "PLN",
-      "date": "2026-11-27",
-      "currentSale": {
-        "price": 54.5,
-        "currency": "PLN",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 54.5,
-        "saleStart": "2026-11-26T14:00:00Z",
-        "saleEnd": "2026-12-17T22:59:59Z"
-      }
+      "date": "2026-11-27"
     },
     "CH": {
       "price": 12,
       "currency": "CHF",
-      "date": "2026-11-27",
-      "currentSale": {
-        "price": 12,
-        "currency": "CHF",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 12,
-        "saleStart": "2026-11-26T14:00:00Z",
-        "saleEnd": "2026-12-17T22:59:59Z"
-      }
+      "date": "2026-11-27"
     }
   },
   "blood-refreshed-supply-switch": {
@@ -961757,7 +962196,16 @@
     "HK": {
       "price": 159,
       "currency": "HKD",
-      "date": "2026-07-29"
+      "date": "2026-07-29",
+      "currentSale": {
+        "price": 159,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 159,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-14T15:59:59Z"
+      }
     },
     "CH": {
       "price": 22.4,
@@ -970153,58 +970601,22 @@
     "AU": {
       "price": 6.75,
       "currency": "AUD",
-      "date": "2026-07-23",
-      "currentSale": {
-        "price": 6.75,
-        "currency": "AUD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 6.75,
-        "saleStart": "2026-11-19T14:00:00Z",
-        "saleEnd": "2026-12-16T12:59:59Z"
-      }
+      "date": "2026-07-23"
     },
     "NZ": {
       "price": 7.42,
       "currency": "NZD",
-      "date": "2026-07-23",
-      "currentSale": {
-        "price": 7.42,
-        "currency": "NZD",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 7.42,
-        "saleStart": "2026-11-19T14:00:00Z",
-        "saleEnd": "2026-12-16T10:59:59Z"
-      }
+      "date": "2026-07-23"
     },
     "NO": {
       "price": 49,
       "currency": "NOK",
-      "date": "2026-07-23",
-      "currentSale": {
-        "price": 49,
-        "currency": "NOK",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 49,
-        "saleStart": "2026-11-19T14:00:00Z",
-        "saleEnd": "2026-12-16T22:59:59Z"
-      }
+      "date": "2026-07-23"
     },
     "PL": {
       "price": 18,
       "currency": "PLN",
-      "date": "2026-07-23",
-      "currentSale": {
-        "price": 18,
-        "currency": "PLN",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 18,
-        "saleStart": "2026-11-19T14:00:00Z",
-        "saleEnd": "2026-12-16T22:59:59Z"
-      }
+      "date": "2026-07-23"
     },
     "US": {
       "price": 4.49,
@@ -970251,16 +970663,7 @@
     "CH": {
       "price": 4.5,
       "currency": "CHF",
-      "date": "2026-11-19",
-      "currentSale": {
-        "price": 4.5,
-        "currency": "CHF",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 4.5,
-        "saleStart": "2026-11-19T14:00:00Z",
-        "saleEnd": "2026-12-16T22:59:59Z"
-      }
+      "date": "2026-11-19"
     }
   },
   "bear-no-grudge-switch": {
@@ -987176,7 +987579,16 @@
     "HK": {
       "price": 29,
       "currency": "HKD",
-      "date": "2026-07-26"
+      "date": "2026-07-26",
+      "currentSale": {
+        "price": 29,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 29,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     },
     "ZA": {
       "price": 58.9,
@@ -999349,7 +999761,16 @@
     "JP": {
       "price": 1485,
       "currency": "JPY",
-      "date": "2026-07-27"
+      "date": "2026-07-27",
+      "currentSale": {
+        "price": 1485,
+        "currency": "JPY",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 1485,
+        "saleStart": "2026-11-29T15:00:00Z",
+        "saleEnd": "2026-12-21T14:59:59Z"
+      }
     },
     "US": {
       "price": 9.99,
@@ -999389,7 +999810,16 @@
     "HK": {
       "price": 90,
       "currency": "HKD",
-      "date": "2026-07-27"
+      "date": "2026-07-27",
+      "currentSale": {
+        "price": 90,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 90,
+        "saleStart": "2026-11-29T15:00:00Z",
+        "saleEnd": "2026-12-21T14:59:59Z"
+      }
     }
   },
   "samurai-shodown-season-pass-2-70070000010089-switch": {
@@ -1011523,63 +1011953,36 @@
     "AU": {
       "price": 31.47,
       "currency": "AUD",
-      "date": "2026-09-30",
-      "currentSale": {
-        "price": 31.47,
-        "currency": "AUD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 31.47,
-        "saleStart": "2026-11-29T14:00:00Z",
-        "saleEnd": "2026-12-06T12:59:59Z"
-      }
+      "date": "2026-09-30"
     },
     "NZ": {
       "price": 34.97,
       "currency": "NZD",
-      "date": "2026-09-30",
-      "currentSale": {
-        "price": 34.97,
-        "currency": "NZD",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 34.97,
-        "saleStart": "2026-11-29T14:00:00Z",
-        "saleEnd": "2026-12-06T10:59:59Z"
-      }
+      "date": "2026-09-30"
     },
     "NO": {
       "price": 224,
       "currency": "NOK",
-      "date": "2026-09-30",
-      "currentSale": {
-        "price": 224,
-        "currency": "NOK",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 224,
-        "saleStart": "2026-11-29T14:00:00Z",
-        "saleEnd": "2026-12-06T22:59:59Z"
-      }
+      "date": "2026-09-30"
     },
     "PL": {
       "price": 84.5,
       "currency": "PLN",
-      "date": "2026-09-30",
-      "currentSale": {
-        "price": 84.5,
-        "currency": "PLN",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 84.5,
-        "saleStart": "2026-11-29T14:00:00Z",
-        "saleEnd": "2026-12-06T22:59:59Z"
-      }
+      "date": "2026-09-30"
     },
     "JP": {
       "price": 2980,
       "currency": "JPY",
-      "date": "2026-07-28"
+      "date": "2026-07-28",
+      "currentSale": {
+        "price": 2980,
+        "currency": "JPY",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2980,
+        "saleStart": "2026-11-17T15:00:00Z",
+        "saleEnd": "2026-12-13T14:59:59Z"
+      }
     },
     "TH": {
       "price": 688,
@@ -1011599,26 +1012002,35 @@
     "HK": {
       "price": 148,
       "currency": "HKD",
-      "date": "2026-09-22"
+      "date": "2026-09-22",
+      "currentSale": {
+        "price": 148,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 148,
+        "saleStart": "2026-11-17T16:00:00Z",
+        "saleEnd": "2026-12-13T15:59:59Z"
+      }
     },
     "PH": {
       "price": 1080,
       "currency": "PHP",
-      "date": "2026-11-17"
+      "date": "2026-11-17",
+      "currentSale": {
+        "price": 1080,
+        "currency": "PHP",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 1080,
+        "saleStart": "2026-11-17T16:00:00Z",
+        "saleEnd": "2026-12-13T15:59:59Z"
+      }
     },
     "CH": {
       "price": 19.95,
       "currency": "CHF",
-      "date": "2026-11-30",
-      "currentSale": {
-        "price": 19.95,
-        "currency": "CHF",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": null,
-        "saleStart": "2026-11-29T14:00:00Z",
-        "saleEnd": "2026-12-06T22:59:59Z"
-      }
+      "date": "2026-11-30"
     }
   },
   "little-nightmares-iii-switch-2": {
@@ -1011665,63 +1012077,36 @@
     "AU": {
       "price": 31.47,
       "currency": "AUD",
-      "date": "2026-09-30",
-      "currentSale": {
-        "price": 31.47,
-        "currency": "AUD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 31.47,
-        "saleStart": "2026-11-29T14:00:00Z",
-        "saleEnd": "2026-12-06T12:59:59Z"
-      }
+      "date": "2026-09-30"
     },
     "NZ": {
       "price": 34.97,
       "currency": "NZD",
-      "date": "2026-09-30",
-      "currentSale": {
-        "price": 34.97,
-        "currency": "NZD",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 34.97,
-        "saleStart": "2026-11-29T14:00:00Z",
-        "saleEnd": "2026-12-06T10:59:59Z"
-      }
+      "date": "2026-09-30"
     },
     "NO": {
       "price": 224,
       "currency": "NOK",
-      "date": "2026-09-30",
-      "currentSale": {
-        "price": 224,
-        "currency": "NOK",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 224,
-        "saleStart": "2026-11-29T14:00:00Z",
-        "saleEnd": "2026-12-06T22:59:59Z"
-      }
+      "date": "2026-09-30"
     },
     "PL": {
       "price": 84.5,
       "currency": "PLN",
-      "date": "2026-09-30",
-      "currentSale": {
-        "price": 84.5,
-        "currency": "PLN",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 84.5,
-        "saleStart": "2026-11-29T14:00:00Z",
-        "saleEnd": "2026-12-06T22:59:59Z"
-      }
+      "date": "2026-09-30"
     },
     "JP": {
       "price": 2980,
       "currency": "JPY",
-      "date": "2026-07-28"
+      "date": "2026-07-28",
+      "currentSale": {
+        "price": 2980,
+        "currency": "JPY",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2980,
+        "saleStart": "2026-11-17T15:00:00Z",
+        "saleEnd": "2026-12-13T14:59:59Z"
+      }
     },
     "TH": {
       "price": 688,
@@ -1011741,26 +1012126,35 @@
     "HK": {
       "price": 148,
       "currency": "HKD",
-      "date": "2026-09-22"
+      "date": "2026-09-22",
+      "currentSale": {
+        "price": 148,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 148,
+        "saleStart": "2026-11-17T16:00:00Z",
+        "saleEnd": "2026-12-13T15:59:59Z"
+      }
     },
     "PH": {
       "price": 1080,
       "currency": "PHP",
-      "date": "2026-11-17"
+      "date": "2026-11-17",
+      "currentSale": {
+        "price": 1080,
+        "currency": "PHP",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 1080,
+        "saleStart": "2026-11-17T16:00:00Z",
+        "saleEnd": "2026-12-13T15:59:59Z"
+      }
     },
     "CH": {
       "price": 19.95,
       "currency": "CHF",
-      "date": "2026-11-30",
-      "currentSale": {
-        "price": 19.95,
-        "currency": "CHF",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": null,
-        "saleStart": "2026-11-29T14:00:00Z",
-        "saleEnd": "2026-12-06T22:59:59Z"
-      }
+      "date": "2026-11-30"
     }
   },
   "monster-hunter-stories-switch": {
@@ -1016942,6 +1017336,20 @@
         "saleStart": "2026-11-26T14:00:00Z",
         "saleEnd": "2026-12-17T22:59:59Z"
       }
+    },
+    "PH": {
+      "price": 99,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 99,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-17T15:59:59Z"
+      }
     }
   },
   "hidden-legends-2-switch": {
@@ -1017457,6 +1017865,20 @@
         "historicPrice": null,
         "saleStart": "2026-11-26T14:00:00Z",
         "saleEnd": "2026-12-16T22:59:59Z"
+      }
+    },
+    "PH": {
+      "price": 99,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 99,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-17T15:59:59Z"
       }
     }
   },
@@ -1065182,58 +1065604,22 @@
     "AU": {
       "price": 22.5,
       "currency": "AUD",
-      "date": "2026-08-01",
-      "currentSale": {
-        "price": 22.5,
-        "currency": "AUD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 22.5,
-        "saleStart": "2026-11-26T14:00:00Z",
-        "saleEnd": "2026-12-17T12:59:59Z"
-      }
+      "date": "2026-08-01"
     },
     "NO": {
       "price": 164,
       "currency": "NOK",
-      "date": "2026-08-01",
-      "currentSale": {
-        "price": 164,
-        "currency": "NOK",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 164,
-        "saleStart": "2026-11-26T14:00:00Z",
-        "saleEnd": "2026-12-17T22:59:59Z"
-      }
+      "date": "2026-08-01"
     },
     "PL": {
       "price": 35.99,
       "currency": "PLN",
-      "date": "2026-08-01",
-      "currentSale": {
-        "price": 35.99,
-        "currency": "PLN",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 35.99,
-        "saleStart": "2026-11-26T14:00:00Z",
-        "saleEnd": "2026-12-17T22:59:59Z"
-      }
+      "date": "2026-08-01"
     },
     "CH": {
       "price": 15,
       "currency": "CHF",
-      "date": "2026-10-23",
-      "currentSale": {
-        "price": 15,
-        "currency": "CHF",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 15,
-        "saleStart": "2026-11-26T14:00:00Z",
-        "saleEnd": "2026-12-17T22:59:59Z"
-      }
+      "date": "2026-10-23"
     },
     "US": {
       "price": 14.99,
@@ -1074954,7 +1075340,16 @@
     "JP": {
       "price": 840,
       "currency": "JPY",
-      "date": "2026-11-18"
+      "date": "2026-11-18",
+      "currentSale": {
+        "price": 840,
+        "currency": "JPY",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 840,
+        "saleStart": "2026-11-18T15:00:00Z",
+        "saleEnd": "2026-12-02T14:59:59Z"
+      }
     },
     "US": {
       "price": 6.99,
@@ -1119422,7 +1119817,16 @@
     "JP": {
       "price": 1584,
       "currency": "JPY",
-      "date": "2026-08-05"
+      "date": "2026-08-05",
+      "currentSale": {
+        "price": 1584,
+        "currency": "JPY",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 1584,
+        "saleStart": "2026-11-30T03:00:00Z",
+        "saleEnd": "2026-12-26T14:59:59Z"
+      }
     }
   },
   "picross-records-of-the-shield-hero-switch": {
@@ -1119479,7 +1119883,16 @@
     "JP": {
       "price": 960,
       "currency": "JPY",
-      "date": "2026-08-05"
+      "date": "2026-08-05",
+      "currentSale": {
+        "price": 960,
+        "currency": "JPY",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 960,
+        "saleStart": "2026-11-30T03:00:00Z",
+        "saleEnd": "2026-12-26T14:59:59Z"
+      }
     }
   },
   "picross-s-capcom-classics-edition-switch": {
@@ -1119511,7 +1119924,16 @@
     "JP": {
       "price": 1440,
       "currency": "JPY",
-      "date": "2026-08-05"
+      "date": "2026-08-05",
+      "currentSale": {
+        "price": 1440,
+        "currency": "JPY",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 1440,
+        "saleStart": "2026-11-30T03:00:00Z",
+        "saleEnd": "2026-12-26T14:59:59Z"
+      }
     },
     "US": {
       "price": 14.39,
@@ -1119593,7 +1120015,16 @@
     "JP": {
       "price": 960,
       "currency": "JPY",
-      "date": "2026-08-05"
+      "date": "2026-08-05",
+      "currentSale": {
+        "price": 960,
+        "currency": "JPY",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 960,
+        "saleStart": "2026-11-30T03:00:00Z",
+        "saleEnd": "2026-12-26T14:59:59Z"
+      }
     }
   },
   "picross-s-genesis-and-master-system-edition-switch": {
@@ -1119650,7 +1120081,16 @@
     "JP": {
       "price": 880,
       "currency": "JPY",
-      "date": "2026-08-05"
+      "date": "2026-08-05",
+      "currentSale": {
+        "price": 880,
+        "currency": "JPY",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 880,
+        "saleStart": "2026-11-30T03:00:00Z",
+        "saleEnd": "2026-12-26T14:59:59Z"
+      }
     }
   },
   "picross-s-namco-legendary-edition-switch": {
@@ -1119707,14 +1120147,32 @@
     "JP": {
       "price": 960,
       "currency": "JPY",
-      "date": "2026-08-05"
+      "date": "2026-08-05",
+      "currentSale": {
+        "price": 960,
+        "currency": "JPY",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 960,
+        "saleStart": "2026-11-30T03:00:00Z",
+        "saleEnd": "2026-12-26T14:59:59Z"
+      }
     }
   },
   "picross-s-snk-classics-and-neogeo-edition-switch": {
     "JP": {
       "price": 1440,
       "currency": "JPY",
-      "date": "2026-08-05"
+      "date": "2026-08-05",
+      "currentSale": {
+        "price": 1440,
+        "currency": "JPY",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 1440,
+        "saleStart": "2026-11-30T03:00:00Z",
+        "saleEnd": "2026-12-26T14:59:59Z"
+      }
     },
     "US": {
       "price": 14.39,
@@ -1119821,7 +1120279,16 @@
     "JP": {
       "price": 800,
       "currency": "JPY",
-      "date": "2026-08-05"
+      "date": "2026-08-05",
+      "currentSale": {
+        "price": 800,
+        "currency": "JPY",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 800,
+        "saleStart": "2026-11-30T03:00:00Z",
+        "saleEnd": "2026-12-26T14:59:59Z"
+      }
     }
   },
   "picross-s5-switch": {
@@ -1119878,7 +1120345,16 @@
     "JP": {
       "price": 800,
       "currency": "JPY",
-      "date": "2026-08-05"
+      "date": "2026-08-05",
+      "currentSale": {
+        "price": 800,
+        "currency": "JPY",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 800,
+        "saleStart": "2026-11-30T03:00:00Z",
+        "saleEnd": "2026-12-26T14:59:59Z"
+      }
     }
   },
   "picross-s6-switch": {
@@ -1119935,7 +1120411,16 @@
     "JP": {
       "price": 800,
       "currency": "JPY",
-      "date": "2026-08-05"
+      "date": "2026-08-05",
+      "currentSale": {
+        "price": 800,
+        "currency": "JPY",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 800,
+        "saleStart": "2026-11-30T03:00:00Z",
+        "saleEnd": "2026-12-26T14:59:59Z"
+      }
     }
   },
   "picross-s7-switch": {
@@ -1119992,7 +1120477,16 @@
     "JP": {
       "price": 800,
       "currency": "JPY",
-      "date": "2026-08-05"
+      "date": "2026-08-05",
+      "currentSale": {
+        "price": 800,
+        "currency": "JPY",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 800,
+        "saleStart": "2026-11-30T03:00:00Z",
+        "saleEnd": "2026-12-26T14:59:59Z"
+      }
     }
   },
   "picross-s8-switch": {
@@ -1120049,7 +1120543,16 @@
     "JP": {
       "price": 800,
       "currency": "JPY",
-      "date": "2026-08-05"
+      "date": "2026-08-05",
+      "currentSale": {
+        "price": 800,
+        "currency": "JPY",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 800,
+        "saleStart": "2026-11-30T03:00:00Z",
+        "saleEnd": "2026-12-26T14:59:59Z"
+      }
     }
   },
   "picross-s9-switch": {
@@ -1120106,7 +1120609,16 @@
     "JP": {
       "price": 800,
       "currency": "JPY",
-      "date": "2026-08-05"
+      "date": "2026-08-05",
+      "currentSale": {
+        "price": 800,
+        "currency": "JPY",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 800,
+        "saleStart": "2026-11-30T03:00:00Z",
+        "saleEnd": "2026-12-26T14:59:59Z"
+      }
     }
   },
   "picross-x-picbits-vs-uzboross-switch": {
@@ -1120611,7 +1121123,16 @@
     "JP": {
       "price": 400,
       "currency": "JPY",
-      "date": "2026-08-05"
+      "date": "2026-08-05",
+      "currentSale": {
+        "price": 400,
+        "currency": "JPY",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 400,
+        "saleStart": "2026-11-30T03:00:00Z",
+        "saleEnd": "2026-12-26T14:59:59Z"
+      }
     }
   },
   "dragons-legacy-monsters-lair-lost-kingdoms-switch": {
@@ -1120705,7 +1121226,16 @@
     "JP": {
       "price": 880,
       "currency": "JPY",
-      "date": "2026-08-05"
+      "date": "2026-08-05",
+      "currentSale": {
+        "price": 880,
+        "currency": "JPY",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 880,
+        "saleStart": "2026-11-30T03:00:00Z",
+        "saleEnd": "2026-12-26T14:59:59Z"
+      }
     }
   },
   "pinball-fx-peanuts-snoopy-pinball-70050000042102-switch": {
@@ -1121059,7 +1121589,16 @@
     "JP": {
       "price": 880,
       "currency": "JPY",
-      "date": "2026-08-05"
+      "date": "2026-08-05",
+      "currentSale": {
+        "price": 880,
+        "currency": "JPY",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 880,
+        "saleStart": "2026-11-30T03:00:00Z",
+        "saleEnd": "2026-12-26T14:59:59Z"
+      }
     }
   },
   "nos-new-operating-system-extended-edition-70070000038928-switch": {
@@ -1121153,7 +1121692,16 @@
     "JP": {
       "price": 720,
       "currency": "JPY",
-      "date": "2026-08-05"
+      "date": "2026-08-05",
+      "currentSale": {
+        "price": 720,
+        "currency": "JPY",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 720,
+        "saleStart": "2026-11-30T03:00:00Z",
+        "saleEnd": "2026-12-26T14:59:59Z"
+      }
     }
   },
   "picross-s3-switch": {
@@ -1121210,7 +1121758,16 @@
     "JP": {
       "price": 800,
       "currency": "JPY",
-      "date": "2026-08-05"
+      "date": "2026-08-05",
+      "currentSale": {
+        "price": 800,
+        "currency": "JPY",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 800,
+        "saleStart": "2026-11-30T03:00:00Z",
+        "saleEnd": "2026-12-26T14:59:59Z"
+      }
     }
   },
   "schoolboy-sim-switch": {
@@ -1121337,9 +1121894,18 @@
       "date": "2026-08-05"
     },
     "JP": {
-      "price": 640,
+      "price": 400,
       "currency": "JPY",
-      "date": "2026-08-05"
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 400,
+        "currency": "JPY",
+        "status": "new_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 640,
+        "saleStart": "2026-11-30T03:00:00Z",
+        "saleEnd": "2026-12-26T14:59:59Z"
+      }
     }
   },
   "amnesia-rebirth-switch-2": {
@@ -1194380,7 +1194946,7 @@
       "currentSale": {
         "price": 5.22,
         "currency": "AUD",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "global_php_v5",
         "historicPrice": 8.36,
         "saleStart": "2026-11-29T23:00:00Z",
@@ -1194476,6 +1195042,20 @@
         "historicPrice": null,
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
+      }
+    },
+    "PH": {
+      "price": 180,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 180,
+        "currency": "PHP",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
       }
     }
   },
@@ -1210373,58 +1210953,22 @@
     "AU": {
       "price": 1.66,
       "currency": "AUD",
-      "date": "2026-11-29",
-      "currentSale": {
-        "price": 1.66,
-        "currency": "AUD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 1.66,
-        "saleStart": "2026-11-28T14:00:00Z",
-        "saleEnd": "2026-12-25T12:59:59Z"
-      }
+      "date": "2026-11-29"
     },
     "NZ": {
       "price": 1.83,
       "currency": "NZD",
-      "date": "2026-11-29",
-      "currentSale": {
-        "price": 1.83,
-        "currency": "NZD",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 1.83,
-        "saleStart": "2026-11-28T14:00:00Z",
-        "saleEnd": "2026-12-25T10:59:59Z"
-      }
+      "date": "2026-11-29"
     },
     "NO": {
       "price": 11,
       "currency": "NOK",
-      "date": "2026-11-29",
-      "currentSale": {
-        "price": 11,
-        "currency": "NOK",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 11,
-        "saleStart": "2026-11-28T14:00:00Z",
-        "saleEnd": "2026-12-25T22:59:59Z"
-      }
+      "date": "2026-11-29"
     },
     "PL": {
       "price": 4.44,
       "currency": "PLN",
-      "date": "2026-11-29",
-      "currentSale": {
-        "price": 4.44,
-        "currency": "PLN",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 4.44,
-        "saleStart": "2026-11-28T14:00:00Z",
-        "saleEnd": "2026-12-25T22:59:59Z"
-      }
+      "date": "2026-11-29"
     },
     "US": {
       "price": 2.15,
@@ -1210464,16 +1211008,7 @@
     "CH": {
       "price": 1.56,
       "currency": "CHF",
-      "date": "2026-11-29",
-      "currentSale": {
-        "price": 1.56,
-        "currency": "CHF",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 1.56,
-        "saleStart": "2026-11-28T14:00:00Z",
-        "saleEnd": "2026-12-25T22:59:59Z"
-      }
+      "date": "2026-11-29"
     }
   },
   "the-bakery-tales-switch": {
@@ -1260908,9 +1261443,18 @@
       "date": "2026-08-27"
     },
     "JP": {
-      "price": 2115,
+      "price": 1880,
       "currency": "JPY",
-      "date": "2026-08-27"
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 1880,
+        "currency": "JPY",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2115,
+        "saleStart": "2026-11-29T15:00:00Z",
+        "saleEnd": "2026-12-21T14:59:59Z"
+      }
     },
     "TH": {
       "price": 629,
@@ -1260926,6 +1261470,20 @@
       "price": 70.2,
       "currency": "MYR",
       "date": "2026-08-27"
+    },
+    "PH": {
+      "price": 740,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 740,
+        "currency": "PHP",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     }
   },
   "aew-fight-forever-ultimate-edition-switch": {
@@ -1309687,58 +1310245,22 @@
     "AU": {
       "price": 69.96,
       "currency": "AUD",
-      "date": "2026-09-30",
-      "currentSale": {
-        "price": 69.96,
-        "currency": "AUD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 69.96,
-        "saleStart": "2026-11-17T14:00:00Z",
-        "saleEnd": "2026-12-06T12:59:59Z"
-      }
+      "date": "2026-09-30"
     },
     "NZ": {
       "price": 83.96,
       "currency": "NZD",
-      "date": "2026-09-30",
-      "currentSale": {
-        "price": 83.96,
-        "currency": "NZD",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 83.96,
-        "saleStart": "2026-11-17T14:00:00Z",
-        "saleEnd": "2026-12-06T10:59:59Z"
-      }
+      "date": "2026-09-30"
     },
     "NO": {
       "price": 538,
       "currency": "NOK",
-      "date": "2026-09-30",
-      "currentSale": {
-        "price": 538,
-        "currency": "NOK",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 538,
-        "saleStart": "2026-11-17T14:00:00Z",
-        "saleEnd": "2026-12-06T22:59:59Z"
-      }
+      "date": "2026-09-30"
     },
     "PL": {
       "price": 209.3,
       "currency": "PLN",
-      "date": "2026-09-30",
-      "currentSale": {
-        "price": 209.3,
-        "currency": "PLN",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 209.3,
-        "saleStart": "2026-11-17T14:00:00Z",
-        "saleEnd": "2026-12-06T22:59:59Z"
-      }
+      "date": "2026-09-30"
     },
     "JP": {
       "price": 5940,
@@ -1309748,16 +1310270,7 @@
     "CH": {
       "price": 48.93,
       "currency": "CHF",
-      "date": "2026-11-17",
-      "currentSale": {
-        "price": 48.93,
-        "currency": "CHF",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 48.93,
-        "saleStart": "2026-11-17T14:00:00Z",
-        "saleEnd": "2026-12-06T22:59:59Z"
-      }
+      "date": "2026-11-17"
     }
   },
   "call-of-warfare-fps-modern-shooter-battleground-switch": {
@@ -1335596,7 +1336109,16 @@
     "HK": {
       "price": 47,
       "currency": "HKD",
-      "date": "2026-09-22"
+      "date": "2026-09-22",
+      "currentSale": {
+        "price": 47,
+        "currency": "HKD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 47,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
     },
     "NO": {
       "price": 67,
@@ -1347234,6 +1347756,20 @@
       "price": 15.13,
       "currency": "PEN",
       "date": "2026-09-25"
+    },
+    "PH": {
+      "price": 239,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 239,
+        "currency": "PHP",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-26T15:59:59Z"
+      }
     }
   },
   "the-lego-ninjago-movie-videogame-switch": {
@@ -1353948,6 +1354484,20 @@
         "historicPrice": 4.19,
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-13T22:59:59Z"
+      }
+    },
+    "PH": {
+      "price": 199,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 199,
+        "currency": "PHP",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-15T15:59:59Z"
       }
     }
   },
@@ -1464918,72 +1465468,27 @@
     "AU": {
       "price": 2.7,
       "currency": "AUD",
-      "date": "2026-11-19",
-      "currentSale": {
-        "price": 2.7,
-        "currency": "AUD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 2.7,
-        "saleStart": "2026-11-19T14:00:00Z",
-        "saleEnd": "2026-12-09T12:59:59Z"
-      }
+      "date": "2026-11-19"
     },
     "NZ": {
       "price": 2.97,
       "currency": "NZD",
-      "date": "2026-11-19",
-      "currentSale": {
-        "price": 2.97,
-        "currency": "NZD",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 2.97,
-        "saleStart": "2026-11-19T14:00:00Z",
-        "saleEnd": "2026-12-09T10:59:59Z"
-      }
+      "date": "2026-11-19"
     },
     "NO": {
       "price": 18,
       "currency": "NOK",
-      "date": "2026-11-19",
-      "currentSale": {
-        "price": 18,
-        "currency": "NOK",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 18,
-        "saleStart": "2026-11-19T14:00:00Z",
-        "saleEnd": "2026-12-09T22:59:59Z"
-      }
+      "date": "2026-11-19"
     },
     "PL": {
       "price": 7.2,
       "currency": "PLN",
-      "date": "2026-11-19",
-      "currentSale": {
-        "price": 7.2,
-        "currency": "PLN",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 7.2,
-        "saleStart": "2026-11-19T14:00:00Z",
-        "saleEnd": "2026-12-09T22:59:59Z"
-      }
+      "date": "2026-11-19"
     },
     "CH": {
       "price": 2.52,
       "currency": "CHF",
-      "date": "2026-11-19",
-      "currentSale": {
-        "price": 2.52,
-        "currency": "CHF",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 2.52,
-        "saleStart": "2026-11-19T14:00:00Z",
-        "saleEnd": "2026-12-09T22:59:59Z"
-      }
+      "date": "2026-11-19"
     }
   },
   "spectrolite-switch": {
@@ -1492162,7 +1492667,7 @@
       "currentSale": {
         "price": 18,
         "currency": "PLN",
-        "status": "unknown",
+        "status": "not_low",
         "statusRule": "global_php_v5",
         "historicPrice": null,
         "saleStart": "2026-11-29T23:00:00Z",
@@ -1492181,6 +1492686,20 @@
         "historicPrice": null,
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
+      }
+    },
+    "PH": {
+      "price": 270,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 270,
+        "currency": "PHP",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
       }
     }
   },
@@ -1492234,7 +1492753,7 @@
       "currentSale": {
         "price": 18,
         "currency": "PLN",
-        "status": "unknown",
+        "status": "not_low",
         "statusRule": "global_php_v5",
         "historicPrice": null,
         "saleStart": "2026-11-29T23:00:00Z",
@@ -1492253,6 +1492772,20 @@
         "historicPrice": null,
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
+      }
+    },
+    "PH": {
+      "price": 270,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 270,
+        "currency": "PHP",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
       }
     }
   },
@@ -1494644,7 +1495177,7 @@
       "currentSale": {
         "price": 10.5,
         "currency": "PLN",
-        "status": "unknown",
+        "status": "not_low",
         "statusRule": "global_php_v5",
         "historicPrice": null,
         "saleStart": "2026-11-29T23:00:00Z",
@@ -1494663,6 +1495196,20 @@
         "historicPrice": null,
         "saleStart": "2026-11-29T23:00:00Z",
         "saleEnd": "2026-12-21T22:59:59Z"
+      }
+    },
+    "PH": {
+      "price": 154,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 154,
+        "currency": "PHP",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
       }
     }
   },
@@ -1494923,6 +1495470,102 @@
         "historicPrice": null,
         "saleStart": "2026-11-29T14:00:00Z",
         "saleEnd": "2026-12-06T22:59:59Z"
+      }
+    }
+  },
+  "fangtopia-switch-2": {
+    "JP": {
+      "price": 1275,
+      "currency": "JPY",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 1275,
+        "currency": "JPY",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T15:00:00Z",
+        "saleEnd": "2026-12-26T14:59:59Z"
+      }
+    }
+  },
+  "kingdom-hearts-hd-1-5-2-5-remix-switch": {
+    "PH": {
+      "price": 1194,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 1194,
+        "currency": "PHP",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
+    }
+  },
+  "kingdom-hearts-collection-i-iii-switch-2": {
+    "PH": {
+      "price": 2214,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 2214,
+        "currency": "PHP",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
+    }
+  },
+  "kingdom-hearts-hd-2-8-final-chapter-prologue-switch-2": {
+    "PH": {
+      "price": 1194,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 1194,
+        "currency": "PHP",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
+    }
+  },
+  "kingdom-hearts-iii-re-mind-dlc-switch-2": {
+    "PH": {
+      "price": 1194,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 1194,
+        "currency": "PHP",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
+      }
+    }
+  },
+  "kingdom-hearts-hd-1-5-2-5-remix-switch-2": {
+    "PH": {
+      "price": 1194,
+      "currency": "PHP",
+      "date": "2026-11-30",
+      "currentSale": {
+        "price": 1194,
+        "currency": "PHP",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-11-29T16:00:00Z",
+        "saleEnd": "2026-12-21T15:59:59Z"
       }
     }
   }
