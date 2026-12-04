@@ -28774,17 +28774,44 @@
     "US": {
       "price": 4.49,
       "currency": "USD",
-      "date": "2026-10-01"
+      "date": "2026-10-01",
+      "currentSale": {
+        "price": 4.49,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "MX": {
       "price": 76.5,
       "currency": "MXN",
-      "date": "2026-10-01"
+      "date": "2026-10-01",
+      "currentSale": {
+        "price": 76.5,
+        "currency": "MXN",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 76.5,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "CA": {
       "price": 6,
       "currency": "CAD",
-      "date": "2026-10-01"
+      "date": "2026-10-01",
+      "currentSale": {
+        "price": 6,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 6,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "JP": {
       "price": 900,
@@ -33168,17 +33195,44 @@
     "US": {
       "price": 2.99,
       "currency": "USD",
-      "date": "2026-10-01"
+      "date": "2026-10-01",
+      "currentSale": {
+        "price": 2.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "MX": {
       "price": 57.59,
       "currency": "MXN",
-      "date": "2026-10-01"
+      "date": "2026-10-01",
+      "currentSale": {
+        "price": 57.59,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 57.59,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "CA": {
       "price": 3.59,
       "currency": "CAD",
-      "date": "2026-10-01"
+      "date": "2026-10-01",
+      "currentSale": {
+        "price": 3.59,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3.59,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "CH": {
       "price": 4.2,
@@ -33215,17 +33269,44 @@
     "US": {
       "price": 2.99,
       "currency": "USD",
-      "date": "2026-10-01"
+      "date": "2026-10-01",
+      "currentSale": {
+        "price": 2.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "MX": {
       "price": 50.4,
       "currency": "MXN",
-      "date": "2026-10-01"
+      "date": "2026-10-01",
+      "currentSale": {
+        "price": 50.4,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 50.4,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "CA": {
       "price": 2.99,
       "currency": "CAD",
-      "date": "2026-10-01"
+      "date": "2026-10-01",
+      "currentSale": {
+        "price": 2.99,
+        "currency": "CAD",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "CH": {
       "price": 6.3,
@@ -50613,22 +50694,58 @@
     "US": {
       "price": 1.99,
       "currency": "USD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 1.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 1.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "MX": {
       "price": 42.99,
       "currency": "MXN",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 42.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 42.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "BR": {
       "price": 11.99,
       "currency": "BRL",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 11.99,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 11.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CA": {
       "price": 2.79,
       "currency": "CAD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 2.79,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.79,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CO": {
       "price": 9198,
@@ -52526,17 +52643,44 @@
     "US": {
       "price": 2.99,
       "currency": "USD",
-      "date": "2026-10-01"
+      "date": "2026-10-01",
+      "currentSale": {
+        "price": 2.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "MX": {
       "price": 58.14,
       "currency": "MXN",
-      "date": "2026-10-01"
+      "date": "2026-10-01",
+      "currentSale": {
+        "price": 58.14,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 58.14,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "CA": {
       "price": 3.77,
       "currency": "CAD",
-      "date": "2026-10-01"
+      "date": "2026-10-01",
+      "currentSale": {
+        "price": 3.77,
+        "currency": "CAD",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3.77,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "CH": {
       "price": 4.2,
@@ -74653,22 +74797,58 @@
     "US": {
       "price": 1.99,
       "currency": "USD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 1.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 1.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "MX": {
       "price": 42.99,
       "currency": "MXN",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 42.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 42.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "BR": {
       "price": 11.99,
       "currency": "BRL",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 11.99,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 11.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CA": {
       "price": 2.79,
       "currency": "CAD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 2.79,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.79,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CO": {
       "price": 9500,
@@ -74678,7 +74858,16 @@
     "AR": {
       "price": 2799.99,
       "currency": "ARS",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 2799.99,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2799.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "PE": {
       "price": 7.49,
@@ -154996,17 +155185,44 @@
     "US": {
       "price": 1.99,
       "currency": "USD",
-      "date": "2026-10-09"
+      "date": "2026-10-09",
+      "currentSale": {
+        "price": 1.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 1.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "MX": {
       "price": 42.99,
       "currency": "MXN",
-      "date": "2026-10-09"
+      "date": "2026-10-09",
+      "currentSale": {
+        "price": 42.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 42.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CA": {
       "price": 2.79,
       "currency": "CAD",
-      "date": "2026-10-09"
+      "date": "2026-10-09",
+      "currentSale": {
+        "price": 2.79,
+        "currency": "CAD",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.79,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CO": {
       "price": 11044,
@@ -155077,6 +155293,34 @@
         "historicPrice": null,
         "saleStart": "2026-11-19T23:00:00Z",
         "saleEnd": "2026-12-18T22:59:59Z"
+      }
+    },
+    "BR": {
+      "price": 11.99,
+      "currency": "BRL",
+      "date": "2026-12-04",
+      "currentSale": {
+        "price": 11.99,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
+    },
+    "AR": {
+      "price": 2802.88,
+      "currency": "ARS",
+      "date": "2026-12-04",
+      "currentSale": {
+        "price": 2802.88,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
       }
     }
   },
@@ -155921,22 +156165,58 @@
     "US": {
       "price": 3.74,
       "currency": "USD",
-      "date": "2026-10-13"
+      "date": "2026-10-13",
+      "currentSale": {
+        "price": 3.74,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3.74,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "MX": {
       "price": 67.35,
       "currency": "MXN",
-      "date": "2026-10-13"
+      "date": "2026-10-13",
+      "currentSale": {
+        "price": 67.35,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 67.35,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "BR": {
       "price": 20.1,
       "currency": "BRL",
-      "date": "2026-10-13"
+      "date": "2026-10-13",
+      "currentSale": {
+        "price": 20.1,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 20.1,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CA": {
       "price": 4.87,
       "currency": "CAD",
-      "date": "2026-10-13"
+      "date": "2026-10-13",
+      "currentSale": {
+        "price": 4.87,
+        "currency": "CAD",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.87,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CO": {
       "price": 14700,
@@ -155946,7 +156226,16 @@
     "AR": {
       "price": 3404.85,
       "currency": "ARS",
-      "date": "2026-10-13"
+      "date": "2026-10-13",
+      "currentSale": {
+        "price": 3404.85,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3404.85,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "PE": {
       "price": 12.6,
@@ -174874,22 +175163,58 @@
     "US": {
       "price": 11.19,
       "currency": "USD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 11.19,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 11.19,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "MX": {
       "price": 159.6,
       "currency": "MXN",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 159.6,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 159.6,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "BR": {
       "price": 35.99,
       "currency": "BRL",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 35.99,
+        "currency": "BRL",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 35.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "CA": {
       "price": 14.39,
       "currency": "CAD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 14.39,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 14.39,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "CO": {
       "price": 27600,
@@ -174899,7 +175224,16 @@
     "AR": {
       "price": 3560,
       "currency": "ARS",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 3560,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3560,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "PE": {
       "price": 26.4,
@@ -194510,16 +194844,7 @@
     "JP": {
       "price": 3839,
       "currency": "JPY",
-      "date": "2026-11-29",
-      "currentSale": {
-        "price": 3839,
-        "currency": "JPY",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 3839,
-        "saleStart": "2026-11-29T15:00:00Z",
-        "saleEnd": "2026-12-21T14:59:59Z"
-      }
+      "date": "2026-11-29"
     },
     "CH": {
       "price": 29.95,
@@ -196569,17 +196894,44 @@
     "US": {
       "price": 8.99,
       "currency": "USD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 8.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 8.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "MX": {
       "price": 167.39,
       "currency": "MXN",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 167.39,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 167.39,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "CA": {
       "price": 11.59,
       "currency": "CAD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 11.59,
+        "currency": "CAD",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 11.59,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "ZA": {
       "price": 159.8,
@@ -222174,19 +222526,46 @@
   },
   "cooking-tycoons-2-3-in-1-bundle-switch": {
     "US": {
-      "price": 2.99,
+      "price": 1.99,
       "currency": "USD",
-      "date": "2026-07-07"
+      "date": "2026-12-04",
+      "currentSale": {
+        "price": 1.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "MX": {
-      "price": 51.64,
+      "price": 42.99,
       "currency": "MXN",
-      "date": "2026-07-07"
+      "date": "2026-12-04",
+      "currentSale": {
+        "price": 42.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 51.64,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CA": {
-      "price": 4.1,
+      "price": 2.79,
       "currency": "CAD",
-      "date": "2026-07-07"
+      "date": "2026-12-04",
+      "currentSale": {
+        "price": 2.79,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.1,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CO": {
       "price": 11044,
@@ -223539,16 +223918,7 @@
     "JP": {
       "price": 5480,
       "currency": "JPY",
-      "date": "2026-12-01",
-      "currentSale": {
-        "price": 5480,
-        "currency": "JPY",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 5480,
-        "saleStart": "2026-12-01T15:00:00Z",
-        "saleEnd": "2026-12-27T14:59:59Z"
-      }
+      "date": "2026-12-01"
     },
     "HK": {
       "price": 269,
@@ -223635,16 +224005,7 @@
     "JP": {
       "price": 5480,
       "currency": "JPY",
-      "date": "2026-12-01",
-      "currentSale": {
-        "price": 5480,
-        "currency": "JPY",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 5480,
-        "saleStart": "2026-12-01T15:00:00Z",
-        "saleEnd": "2026-12-27T14:59:59Z"
-      }
+      "date": "2026-12-01"
     },
     "ZA": {
       "price": 870.3,
@@ -224890,17 +225251,44 @@
     "US": {
       "price": 1.99,
       "currency": "USD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 1.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 1.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "MX": {
       "price": 42.99,
       "currency": "MXN",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 42.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 42.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CA": {
       "price": 2.79,
       "currency": "CAD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 2.79,
+        "currency": "CAD",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.79,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CO": {
       "price": 8600,
@@ -228440,17 +228828,44 @@
     "US": {
       "price": 2.49,
       "currency": "USD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 2.49,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.49,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "MX": {
       "price": 43,
       "currency": "MXN",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 43,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 43,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CA": {
       "price": 3.41,
       "currency": "CAD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 3.41,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3.41,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CO": {
       "price": 9197,
@@ -230393,17 +230808,44 @@
     "US": {
       "price": 2.99,
       "currency": "USD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 2.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "MX": {
       "price": 51.64,
       "currency": "MXN",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 51.64,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 51.64,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CA": {
       "price": 4.1,
       "currency": "CAD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 4.1,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.1,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CO": {
       "price": 11044,
@@ -234892,17 +235334,44 @@
     "US": {
       "price": 2.99,
       "currency": "USD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 2.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "MX": {
       "price": 51.64,
       "currency": "MXN",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 51.64,
+        "currency": "MXN",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 51.64,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CA": {
       "price": 4.05,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 4.1,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.05,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CO": {
       "price": 11044,
@@ -258012,22 +258481,58 @@
     "US": {
       "price": 2.99,
       "currency": "USD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 2.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "MX": {
       "price": 50.93,
       "currency": "MXN",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 50.93,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 50.93,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "BR": {
       "price": 16.25,
       "currency": "BRL",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 16.25,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 16.25,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CA": {
       "price": 3.84,
       "currency": "CAD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 3.84,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3.84,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "ZA": {
       "price": 53.9,
@@ -299254,17 +299759,44 @@
     "US": {
       "price": 1.99,
       "currency": "USD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 1.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 1.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "MX": {
       "price": 42.99,
       "currency": "MXN",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 42.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 42.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CA": {
       "price": 2.79,
       "currency": "CAD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 2.79,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.79,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CO": {
       "price": 8600,
@@ -301756,22 +302288,58 @@
     "US": {
       "price": 7.49,
       "currency": "USD",
-      "date": "2026-10-13"
+      "date": "2026-10-13",
+      "currentSale": {
+        "price": 7.49,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 7.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "MX": {
       "price": 129.5,
       "currency": "MXN",
-      "date": "2026-10-13"
+      "date": "2026-10-13",
+      "currentSale": {
+        "price": 129.5,
+        "currency": "MXN",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 129.5,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "BR": {
       "price": 39,
       "currency": "BRL",
-      "date": "2026-10-13"
+      "date": "2026-10-13",
+      "currentSale": {
+        "price": 39,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 39,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CA": {
       "price": 10.15,
       "currency": "CAD",
-      "date": "2026-10-13"
+      "date": "2026-10-13",
+      "currentSale": {
+        "price": 10.15,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 10.15,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CO": {
       "price": 27500,
@@ -301781,7 +302349,16 @@
     "AR": {
       "price": 10500,
       "currency": "ARS",
-      "date": "2026-10-13"
+      "date": "2026-10-13",
+      "currentSale": {
+        "price": 10500,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 10500,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "PE": {
       "price": 25,
@@ -305313,16 +305890,7 @@
     "HK": {
       "price": 139,
       "currency": "HKD",
-      "date": "2026-09-06",
-      "currentSale": {
-        "price": 191,
-        "currency": "HKD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 139,
-        "saleStart": "2026-11-22T16:00:00Z",
-        "saleEnd": "2026-12-13T15:59:59Z"
-      }
+      "date": "2026-09-06"
     },
     "ZA": {
       "price": 337.05,
@@ -317183,22 +317751,58 @@
     "US": {
       "price": 2.99,
       "currency": "USD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 2.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "MX": {
       "price": 55.9,
       "currency": "MXN",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 55.9,
+        "currency": "MXN",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 55.9,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "BR": {
       "price": 16.5,
       "currency": "BRL",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 16.5,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 16.5,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CA": {
       "price": 4.1,
       "currency": "CAD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 4.1,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.1,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CO": {
       "price": 12550,
@@ -317208,7 +317812,16 @@
     "AR": {
       "price": 3500,
       "currency": "ARS",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 3500,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3500,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "PE": {
       "price": 10.79,
@@ -335341,17 +335954,44 @@
     "US": {
       "price": 2.79,
       "currency": "USD",
-      "date": "2026-08-09"
+      "date": "2026-08-09",
+      "currentSale": {
+        "price": 3.19,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.79,
+        "saleStart": "2026-11-19T17:00:00Z",
+        "saleEnd": "2026-12-10T07:59:59Z"
+      }
     },
     "MX": {
       "price": 52.49,
       "currency": "MXN",
-      "date": "2026-08-09"
+      "date": "2026-08-09",
+      "currentSale": {
+        "price": 59.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 52.49,
+        "saleStart": "2026-11-19T17:00:00Z",
+        "saleEnd": "2026-12-10T07:59:59Z"
+      }
     },
     "CA": {
       "price": 3.49,
       "currency": "CAD",
-      "date": "2026-08-09"
+      "date": "2026-08-09",
+      "currentSale": {
+        "price": 3.99,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3.49,
+        "saleStart": "2026-11-19T17:00:00Z",
+        "saleEnd": "2026-12-10T07:59:59Z"
+      }
     },
     "CH": {
       "price": 2.96,
@@ -338151,22 +338791,58 @@
     "US": {
       "price": 12.99,
       "currency": "USD",
-      "date": "2026-11-22"
+      "date": "2026-11-22",
+      "currentSale": {
+        "price": 12.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 12.99,
+        "saleStart": "2026-11-22T17:00:00Z",
+        "saleEnd": "2026-12-13T07:59:59Z"
+      }
     },
     "MX": {
       "price": 148.19,
       "currency": "MXN",
-      "date": "2026-11-22"
+      "date": "2026-11-22",
+      "currentSale": {
+        "price": 148.19,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 148.19,
+        "saleStart": "2026-11-22T17:00:00Z",
+        "saleEnd": "2026-12-13T07:59:59Z"
+      }
     },
     "BR": {
       "price": 25.99,
       "currency": "BRL",
-      "date": "2026-11-22"
+      "date": "2026-11-22",
+      "currentSale": {
+        "price": 25.99,
+        "currency": "BRL",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 25.99,
+        "saleStart": "2026-11-22T17:00:00Z",
+        "saleEnd": "2026-12-13T07:59:59Z"
+      }
     },
     "CA": {
       "price": 16.89,
       "currency": "CAD",
-      "date": "2026-11-22"
+      "date": "2026-11-22",
+      "currentSale": {
+        "price": 16.89,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 16.89,
+        "saleStart": "2026-11-22T17:00:00Z",
+        "saleEnd": "2026-12-13T07:59:59Z"
+      }
     },
     "CO": {
       "price": 33250,
@@ -338176,7 +338852,16 @@
     "AR": {
       "price": 9750,
       "currency": "ARS",
-      "date": "2026-11-22"
+      "date": "2026-11-22",
+      "currentSale": {
+        "price": 9750,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 9750,
+        "saleStart": "2026-11-22T17:00:00Z",
+        "saleEnd": "2026-12-13T07:59:59Z"
+      }
     },
     "PE": {
       "price": 30.1,
@@ -349198,17 +349883,44 @@
     "US": {
       "price": 1.99,
       "currency": "USD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 1.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 1.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "MX": {
       "price": 42.99,
       "currency": "MXN",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 42.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 42.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CA": {
       "price": 2.79,
       "currency": "CAD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 2.79,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.79,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CO": {
       "price": 8600,
@@ -354015,17 +354727,44 @@
     "US": {
       "price": 2.49,
       "currency": "USD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 2.49,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.49,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "MX": {
       "price": 43,
       "currency": "MXN",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 43,
+        "currency": "MXN",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 43,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CA": {
       "price": 3.41,
       "currency": "CAD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 3.41,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3.41,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CO": {
       "price": 9197,
@@ -375499,22 +376238,58 @@
     "MX": {
       "price": 42.99,
       "currency": "MXN",
-      "date": "2026-09-05"
+      "date": "2026-09-05",
+      "currentSale": {
+        "price": 55.9,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 42.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "US": {
       "price": 1.99,
       "currency": "USD",
-      "date": "2026-09-05"
+      "date": "2026-09-05",
+      "currentSale": {
+        "price": 2.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 1.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "BR": {
       "price": 11.99,
       "currency": "BRL",
-      "date": "2026-09-05"
+      "date": "2026-09-05",
+      "currentSale": {
+        "price": 16.5,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 11.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CA": {
       "price": 2.79,
       "currency": "CAD",
-      "date": "2026-09-05"
+      "date": "2026-09-05",
+      "currentSale": {
+        "price": 4.1,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.79,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CO": {
       "price": 9500,
@@ -375524,7 +376299,16 @@
     "AR": {
       "price": 2799.99,
       "currency": "ARS",
-      "date": "2026-09-05"
+      "date": "2026-09-05",
+      "currentSale": {
+        "price": 3500,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2799.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "PE": {
       "price": 7.49,
@@ -379793,24 +380577,60 @@
   },
   "perfect-tides-station-to-station-switch": {
     "US": {
-      "price": 15.99,
+      "price": 14.99,
       "currency": "USD",
-      "date": "2026-07-07"
+      "date": "2026-12-04",
+      "currentSale": {
+        "price": 14.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 15.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "MX": {
-      "price": 182.39,
+      "price": 170.99,
       "currency": "MXN",
-      "date": "2026-07-07"
+      "date": "2026-12-04",
+      "currentSale": {
+        "price": 170.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 182.39,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "BR": {
-      "price": 47.99,
+      "price": 44.99,
       "currency": "BRL",
-      "date": "2026-07-07"
+      "date": "2026-12-04",
+      "currentSale": {
+        "price": 44.99,
+        "currency": "BRL",
+        "status": "new_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 47.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CA": {
-      "price": 20.79,
+      "price": 19.49,
       "currency": "CAD",
-      "date": "2026-07-07"
+      "date": "2026-12-04",
+      "currentSale": {
+        "price": 19.49,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 20.79,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CO": {
       "price": 38000,
@@ -379818,9 +380638,18 @@
       "date": "2026-07-07"
     },
     "AR": {
-      "price": 11600,
+      "price": 10875,
       "currency": "ARS",
-      "date": "2026-07-07"
+      "date": "2026-12-04",
+      "currentSale": {
+        "price": 10875,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 11600,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "PE": {
       "price": 34.4,
@@ -419915,22 +420744,58 @@
     "US": {
       "price": 2.99,
       "currency": "USD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 2.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "MX": {
       "price": 51.64,
       "currency": "MXN",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 51.64,
+        "currency": "MXN",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 51.64,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "BR": {
       "price": 15.43,
       "currency": "BRL",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 15.43,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 15.43,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CA": {
       "price": 4.1,
       "currency": "CAD",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 4.1,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.1,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CO": {
       "price": 11044,
@@ -419940,7 +420805,16 @@
     "AR": {
       "price": 4211.36,
       "currency": "ARS",
-      "date": "2026-07-07"
+      "date": "2026-07-07",
+      "currentSale": {
+        "price": 4211.36,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4211.36,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "PE": {
       "price": 10.05,
@@ -465766,86 +466640,32 @@
     "US": {
       "price": 7.99,
       "currency": "USD",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 7.99,
-        "currency": "USD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 7.99,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "MX": {
       "price": 91.19,
       "currency": "MXN",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 91.19,
-        "currency": "MXN",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 91.19,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "BR": {
       "price": 27.99,
       "currency": "BRL",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 27.99,
-        "currency": "BRL",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 27.99,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "CA": {
       "price": 10.39,
       "currency": "CAD",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 10.39,
-        "currency": "CAD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 10.39,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "CO": {
       "price": 19000,
       "currency": "COP",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 19000,
-        "currency": "COP",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 19000,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "PE": {
       "price": 17.2,
       "currency": "PEN",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 17.2,
-        "currency": "PEN",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 17.2,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "JP": {
       "price": 1000,
@@ -465896,100 +466716,37 @@
     "US": {
       "price": 19.49,
       "currency": "USD",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 19.49,
-        "currency": "USD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 19.49,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "MX": {
       "price": 399.75,
       "currency": "MXN",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 399.75,
-        "currency": "MXN",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 399.75,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "BR": {
       "price": 105.1,
       "currency": "BRL",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 105.1,
-        "currency": "BRL",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 105.1,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "CA": {
       "price": 26.31,
       "currency": "CAD",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 26.31,
-        "currency": "CAD",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 26.31,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "CO": {
       "price": 87067,
       "currency": "COP",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 87067,
-        "currency": "COP",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 87067,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "AR": {
       "price": 19499.99,
       "currency": "ARS",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 19499.99,
-        "currency": "ARS",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 19499.99,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "PE": {
       "price": 74.1,
       "currency": "PEN",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 74.1,
-        "currency": "PEN",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 74.1,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "CH": {
       "price": 19.5,
@@ -466068,100 +466825,37 @@
     "US": {
       "price": 6.49,
       "currency": "USD",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 6.49,
-        "currency": "USD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 6.49,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "MX": {
       "price": 133.25,
       "currency": "MXN",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 133.25,
-        "currency": "MXN",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 133.25,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "BR": {
       "price": 35.03,
       "currency": "BRL",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 35.03,
-        "currency": "BRL",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 35.03,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "CA": {
       "price": 8.76,
       "currency": "CAD",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 8.76,
-        "currency": "CAD",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 8.76,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "CO": {
       "price": 29022,
       "currency": "COP",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 29022,
-        "currency": "COP",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 29022,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "AR": {
       "price": 6499.35,
       "currency": "ARS",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 6499.35,
-        "currency": "ARS",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 6499.35,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "PE": {
       "price": 24.7,
       "currency": "PEN",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 24.7,
-        "currency": "PEN",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 24.7,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "JP": {
       "price": 1001,
@@ -466212,100 +466906,37 @@
     "US": {
       "price": 12.99,
       "currency": "USD",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 12.99,
-        "currency": "USD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 12.99,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "MX": {
       "price": 331.5,
       "currency": "MXN",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 331.5,
-        "currency": "MXN",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 331.5,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "BR": {
       "price": 70.2,
       "currency": "BRL",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 70.2,
-        "currency": "BRL",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 70.2,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "CA": {
       "price": 21.44,
       "currency": "CAD",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 21.44,
-        "currency": "CAD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 21.44,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "CO": {
       "price": 58045,
       "currency": "COP",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 58045,
-        "currency": "COP",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 58045,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "AR": {
       "price": 12999.35,
       "currency": "ARS",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 12999.35,
-        "currency": "ARS",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 12999.35,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "PE": {
       "price": 49.4,
       "currency": "PEN",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 49.4,
-        "currency": "PEN",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 49.4,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "JP": {
       "price": 2002,
@@ -466356,100 +466987,37 @@
     "US": {
       "price": 6.49,
       "currency": "USD",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 6.49,
-        "currency": "USD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 6.49,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "MX": {
       "price": 133.25,
       "currency": "MXN",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 133.25,
-        "currency": "MXN",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 133.25,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "BR": {
       "price": 35.03,
       "currency": "BRL",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 35.03,
-        "currency": "BRL",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 35.03,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "CA": {
       "price": 8.76,
       "currency": "CAD",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 8.76,
-        "currency": "CAD",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 8.76,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "CO": {
       "price": 29022,
       "currency": "COP",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 29022,
-        "currency": "COP",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 29022,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "AR": {
       "price": 6499.35,
       "currency": "ARS",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 6499.35,
-        "currency": "ARS",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 6499.35,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "PE": {
       "price": 24.7,
       "currency": "PEN",
-      "date": "2026-07-31",
-      "currentSale": {
-        "price": 24.7,
-        "currency": "PEN",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 24.7,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-07-31"
     },
     "JP": {
       "price": 1001,
@@ -483908,22 +484476,58 @@
     "US": {
       "price": 1.99,
       "currency": "USD",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 1.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 1.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "MX": {
       "price": 42.99,
       "currency": "MXN",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 42.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 42.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "BR": {
       "price": 11.99,
       "currency": "BRL",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 11.99,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 11.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "CA": {
       "price": 2.79,
       "currency": "CAD",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 2.79,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.79,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "CO": {
       "price": 9500,
@@ -483933,7 +484537,16 @@
     "AR": {
       "price": 2799.99,
       "currency": "ARS",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 2799.99,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2799.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "PE": {
       "price": 7.49,
@@ -494665,22 +495278,58 @@
     "US": {
       "price": 1.99,
       "currency": "USD",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 1.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 1.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "MX": {
       "price": 42.99,
       "currency": "MXN",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 42.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 42.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "BR": {
       "price": 11.99,
       "currency": "BRL",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 11.99,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 11.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "CA": {
       "price": 2.79,
       "currency": "CAD",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 2.79,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.79,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "CO": {
       "price": 9500,
@@ -494690,7 +495339,16 @@
     "AR": {
       "price": 2799.99,
       "currency": "ARS",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 2799.99,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2799.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "PE": {
       "price": 7.49,
@@ -498284,22 +498942,58 @@
     "US": {
       "price": 14.99,
       "currency": "USD",
-      "date": "2026-11-17"
+      "date": "2026-11-17",
+      "currentSale": {
+        "price": 14.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 14.99,
+        "saleStart": "2026-11-16T17:00:00Z",
+        "saleEnd": "2026-12-07T07:59:59Z"
+      }
     },
     "MX": {
       "price": 282.5,
       "currency": "MXN",
-      "date": "2026-11-17"
+      "date": "2026-11-17",
+      "currentSale": {
+        "price": 282.5,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 282.5,
+        "saleStart": "2026-11-16T17:00:00Z",
+        "saleEnd": "2026-12-07T07:59:59Z"
+      }
     },
     "BR": {
       "price": 85,
       "currency": "BRL",
-      "date": "2026-11-17"
+      "date": "2026-11-17",
+      "currentSale": {
+        "price": 85,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 85,
+        "saleStart": "2026-11-16T17:00:00Z",
+        "saleEnd": "2026-12-07T07:59:59Z"
+      }
     },
     "CA": {
       "price": 19.99,
       "currency": "CAD",
-      "date": "2026-11-17"
+      "date": "2026-11-17",
+      "currentSale": {
+        "price": 19.99,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 19.99,
+        "saleStart": "2026-11-16T17:00:00Z",
+        "saleEnd": "2026-12-07T07:59:59Z"
+      }
     },
     "CO": {
       "price": 81884,
@@ -498309,7 +499003,16 @@
     "AR": {
       "price": 19466.75,
       "currency": "ARS",
-      "date": "2026-11-17"
+      "date": "2026-11-17",
+      "currentSale": {
+        "price": 19466.75,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 19466.75,
+        "saleStart": "2026-11-16T17:00:00Z",
+        "saleEnd": "2026-12-07T07:59:59Z"
+      }
     },
     "PE": {
       "price": 70.99,
@@ -510403,22 +511106,58 @@
     "US": {
       "price": 29.99,
       "currency": "USD",
-      "date": "2026-10-19"
+      "date": "2026-10-19",
+      "currentSale": {
+        "price": 29.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 29.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "MX": {
       "price": 549.99,
       "currency": "MXN",
-      "date": "2026-10-19"
+      "date": "2026-10-19",
+      "currentSale": {
+        "price": 549.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 549.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "BR": {
       "price": 124.5,
       "currency": "BRL",
-      "date": "2026-10-19"
+      "date": "2026-10-19",
+      "currentSale": {
+        "price": 124.5,
+        "currency": "BRL",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 124.5,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CA": {
       "price": 38.99,
       "currency": "CAD",
-      "date": "2026-10-19"
+      "date": "2026-10-19",
+      "currentSale": {
+        "price": 38.99,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 38.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CO": {
       "price": 112494,
@@ -510428,7 +511167,16 @@
     "AR": {
       "price": 24500,
       "currency": "ARS",
-      "date": "2026-10-19"
+      "date": "2026-10-19",
+      "currentSale": {
+        "price": 24500,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 24500,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "PE": {
       "price": 75,
@@ -546489,16 +547237,7 @@
     "PH": {
       "price": 1830,
       "currency": "PHP",
-      "date": "2026-11-20",
-      "currentSale": {
-        "price": 1830,
-        "currency": "PHP",
-        "status": "unknown",
-        "statusRule": "global_php_v5",
-        "historicPrice": null,
-        "saleStart": "2026-11-20T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-11-20"
     }
   },
   "crown-trick-switch": {
@@ -628152,22 +628891,58 @@
     "US": {
       "price": 3.99,
       "currency": "USD",
-      "date": "2026-08-28"
+      "date": "2026-08-28",
+      "currentSale": {
+        "price": 4.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 59.99,
       "currency": "MXN",
-      "date": "2026-08-28"
+      "date": "2026-08-28",
+      "currentSale": {
+        "price": 74.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 59.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 19.99,
       "currency": "BRL",
-      "date": "2026-08-28"
+      "date": "2026-08-28",
+      "currentSale": {
+        "price": 24.99,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 19.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CA": {
       "price": 5.49,
       "currency": "CAD",
-      "date": "2026-08-28"
+      "date": "2026-08-28",
+      "currentSale": {
+        "price": 6.99,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 5.49,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 13999,
@@ -628177,7 +628952,16 @@
     "AR": {
       "price": 5499.99,
       "currency": "ARS",
-      "date": "2026-08-28"
+      "date": "2026-08-28",
+      "currentSale": {
+        "price": 6949.99,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 5499.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "PE": {
       "price": 13.99,
@@ -655128,22 +655912,58 @@
     "US": {
       "price": 2.49,
       "currency": "USD",
-      "date": "2026-07-12"
+      "date": "2026-07-12",
+      "currentSale": {
+        "price": 2.49,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.49,
+        "saleStart": "2026-12-04T13:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "MX": {
       "price": 43.95,
       "currency": "MXN",
-      "date": "2026-07-12"
+      "date": "2026-07-12",
+      "currentSale": {
+        "price": 43.95,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 43.95,
+        "saleStart": "2026-12-04T13:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "BR": {
       "price": 12.56,
       "currency": "BRL",
-      "date": "2026-07-12"
+      "date": "2026-07-12",
+      "currentSale": {
+        "price": 12.56,
+        "currency": "BRL",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 12.56,
+        "saleStart": "2026-12-04T13:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CA": {
       "price": 3.36,
       "currency": "CAD",
-      "date": "2026-07-12"
+      "date": "2026-07-12",
+      "currentSale": {
+        "price": 3.36,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3.36,
+        "saleStart": "2026-12-04T13:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CO": {
       "price": 11930,
@@ -662375,22 +663195,58 @@
     "US": {
       "price": 2.95,
       "currency": "USD",
-      "date": "2026-11-28"
+      "date": "2026-11-28",
+      "currentSale": {
+        "price": 2.95,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.95,
+        "saleStart": "2026-11-28T17:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "MX": {
       "price": 53.11,
       "currency": "MXN",
-      "date": "2026-11-28"
+      "date": "2026-11-28",
+      "currentSale": {
+        "price": 53.11,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 53.11,
+        "saleStart": "2026-11-28T17:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "BR": {
       "price": 16.35,
       "currency": "BRL",
-      "date": "2026-11-28"
+      "date": "2026-11-28",
+      "currentSale": {
+        "price": 16.35,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 16.35,
+        "saleStart": "2026-11-28T17:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CA": {
       "price": 3.99,
       "currency": "CAD",
-      "date": "2026-11-28"
+      "date": "2026-11-28",
+      "currentSale": {
+        "price": 3.99,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3.99,
+        "saleStart": "2026-11-28T17:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CO": {
       "price": 11500,
@@ -662400,7 +663256,16 @@
     "AR": {
       "price": 2799.99,
       "currency": "ARS",
-      "date": "2026-11-28"
+      "date": "2026-11-28",
+      "currentSale": {
+        "price": 2799.99,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2799.99,
+        "saleStart": "2026-11-28T17:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "PE": {
       "price": 12.45,
@@ -665013,22 +665878,58 @@
     "US": {
       "price": 2.48,
       "currency": "USD",
-      "date": "2026-11-28"
+      "date": "2026-11-28",
+      "currentSale": {
+        "price": 2.48,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.48,
+        "saleStart": "2026-11-28T17:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "MX": {
       "price": 42.99,
       "currency": "MXN",
-      "date": "2026-11-28"
+      "date": "2026-11-28",
+      "currentSale": {
+        "price": 42.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 42.99,
+        "saleStart": "2026-11-28T17:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "BR": {
       "price": 12.31,
       "currency": "BRL",
-      "date": "2026-11-28"
+      "date": "2026-11-28",
+      "currentSale": {
+        "price": 12.31,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 12.31,
+        "saleStart": "2026-11-28T17:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CA": {
       "price": 3.28,
       "currency": "CAD",
-      "date": "2026-11-28"
+      "date": "2026-11-28",
+      "currentSale": {
+        "price": 3.28,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3.28,
+        "saleStart": "2026-11-28T17:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CO": {
       "price": 9173,
@@ -665038,7 +665939,16 @@
     "AR": {
       "price": 2799.99,
       "currency": "ARS",
-      "date": "2026-07-13"
+      "date": "2026-07-13",
+      "currentSale": {
+        "price": 2799.99,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2799.99,
+        "saleStart": "2026-11-28T17:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "PE": {
       "price": 9.17,
@@ -675350,22 +676260,58 @@
     "US": {
       "price": 2.99,
       "currency": "USD",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 2.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "MX": {
       "price": 55.9,
       "currency": "MXN",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 55.9,
+        "currency": "MXN",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 55.9,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "BR": {
       "price": 16.5,
       "currency": "BRL",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 16.5,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 16.5,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CA": {
       "price": 4.1,
       "currency": "CAD",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 4.1,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.1,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CO": {
       "price": 12550,
@@ -675375,7 +676321,16 @@
     "AR": {
       "price": 3500,
       "currency": "ARS",
-      "date": "2026-07-14"
+      "date": "2026-07-14",
+      "currentSale": {
+        "price": 3500,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3500,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "PE": {
       "price": 10.79,
@@ -794833,22 +795788,58 @@
     "US": {
       "price": 2.99,
       "currency": "USD",
-      "date": "2026-07-20"
+      "date": "2026-07-20",
+      "currentSale": {
+        "price": 2.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "MX": {
       "price": 55.9,
       "currency": "MXN",
-      "date": "2026-07-20"
+      "date": "2026-07-20",
+      "currentSale": {
+        "price": 55.9,
+        "currency": "MXN",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 55.9,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "BR": {
       "price": 16.5,
       "currency": "BRL",
-      "date": "2026-07-20"
+      "date": "2026-07-20",
+      "currentSale": {
+        "price": 16.5,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 16.5,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CA": {
       "price": 4.1,
       "currency": "CAD",
-      "date": "2026-07-20"
+      "date": "2026-07-20",
+      "currentSale": {
+        "price": 4.1,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.1,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CO": {
       "price": 12550,
@@ -794858,7 +795849,16 @@
     "AR": {
       "price": 3500,
       "currency": "ARS",
-      "date": "2026-07-20"
+      "date": "2026-07-20",
+      "currentSale": {
+        "price": 3500,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3500,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "PE": {
       "price": 10.79,
@@ -795703,22 +796703,58 @@
     "US": {
       "price": 29.99,
       "currency": "USD",
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "currentSale": {
+        "price": 29.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 29.99,
+        "saleStart": "2026-12-02T08:00:00Z",
+        "saleEnd": "2026-12-22T07:59:59Z"
+      }
     },
     "MX": {
       "price": 699.6,
       "currency": "MXN",
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "currentSale": {
+        "price": 699.6,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 699.6,
+        "saleStart": "2026-12-02T08:00:00Z",
+        "saleEnd": "2026-12-22T07:59:59Z"
+      }
     },
     "BR": {
       "price": 171.6,
       "currency": "BRL",
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "currentSale": {
+        "price": 171.6,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 171.6,
+        "saleStart": "2026-12-02T08:00:00Z",
+        "saleEnd": "2026-12-22T07:59:59Z"
+      }
     },
     "CA": {
       "price": 40.19,
       "currency": "CAD",
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "currentSale": {
+        "price": 40.19,
+        "currency": "CAD",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 40.19,
+        "saleStart": "2026-12-02T08:00:00Z",
+        "saleEnd": "2026-12-22T07:59:59Z"
+      }
     },
     "CO": {
       "price": 158080,
@@ -795728,7 +796764,16 @@
     "AR": {
       "price": 34907.4,
       "currency": "ARS",
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "currentSale": {
+        "price": 34907.4,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 34907.4,
+        "saleStart": "2026-12-02T08:00:00Z",
+        "saleEnd": "2026-12-22T07:59:59Z"
+      }
     },
     "PE": {
       "price": 146.25,
@@ -800685,22 +801730,58 @@
     "US": {
       "price": 17.99,
       "currency": "USD",
-      "date": "2026-12-01"
+      "date": "2026-12-01",
+      "currentSale": {
+        "price": 17.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 17.99,
+        "saleStart": "2026-12-01T17:00:00Z",
+        "saleEnd": "2026-12-31T07:59:59Z"
+      }
     },
     "MX": {
       "price": 329.7,
       "currency": "MXN",
-      "date": "2026-12-01"
+      "date": "2026-12-01",
+      "currentSale": {
+        "price": 329.7,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 329.7,
+        "saleStart": "2026-12-01T17:00:00Z",
+        "saleEnd": "2026-12-31T07:59:59Z"
+      }
     },
     "BR": {
       "price": 89.97,
       "currency": "BRL",
-      "date": "2026-12-01"
+      "date": "2026-12-01",
+      "currentSale": {
+        "price": 89.97,
+        "currency": "BRL",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 89.97,
+        "saleStart": "2026-12-01T17:00:00Z",
+        "saleEnd": "2026-12-31T07:59:59Z"
+      }
     },
     "CA": {
       "price": 23.99,
       "currency": "CAD",
-      "date": "2026-12-01"
+      "date": "2026-12-01",
+      "currentSale": {
+        "price": 23.99,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 23.99,
+        "saleStart": "2026-12-01T17:00:00Z",
+        "saleEnd": "2026-12-31T07:59:59Z"
+      }
     },
     "CO": {
       "price": 87999,
@@ -800710,7 +801791,16 @@
     "AR": {
       "price": 17099.7,
       "currency": "ARS",
-      "date": "2026-12-01"
+      "date": "2026-12-01",
+      "currentSale": {
+        "price": 17099.7,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 17099.7,
+        "saleStart": "2026-12-01T17:00:00Z",
+        "saleEnd": "2026-12-31T07:59:59Z"
+      }
     },
     "PE": {
       "price": 79.6,
@@ -861312,22 +862402,58 @@
     "US": {
       "price": 7.2,
       "currency": "USD",
-      "date": "2026-11-17"
+      "date": "2026-11-17",
+      "currentSale": {
+        "price": 7.2,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 7.2,
+        "saleStart": "2026-11-17T08:00:00Z",
+        "saleEnd": "2026-12-09T07:59:59Z"
+      }
     },
     "MX": {
       "price": 72,
       "currency": "MXN",
-      "date": "2026-11-17"
+      "date": "2026-11-17",
+      "currentSale": {
+        "price": 72,
+        "currency": "MXN",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 72,
+        "saleStart": "2026-11-17T08:00:00Z",
+        "saleEnd": "2026-12-09T07:59:59Z"
+      }
     },
     "BR": {
       "price": 38.4,
       "currency": "BRL",
-      "date": "2026-11-17"
+      "date": "2026-11-17",
+      "currentSale": {
+        "price": 38.4,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 38.4,
+        "saleStart": "2026-11-17T08:00:00Z",
+        "saleEnd": "2026-12-09T07:59:59Z"
+      }
     },
     "CA": {
       "price": 8.16,
       "currency": "CAD",
-      "date": "2026-11-17"
+      "date": "2026-11-17",
+      "currentSale": {
+        "price": 8.16,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 8.16,
+        "saleStart": "2026-11-17T08:00:00Z",
+        "saleEnd": "2026-12-09T07:59:59Z"
+      }
     },
     "CO": {
       "price": 28438,
@@ -861337,7 +862463,16 @@
     "AR": {
       "price": 6720,
       "currency": "ARS",
-      "date": "2026-11-17"
+      "date": "2026-11-17",
+      "currentSale": {
+        "price": 6720,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 6720,
+        "saleStart": "2026-11-17T08:00:00Z",
+        "saleEnd": "2026-12-09T07:59:59Z"
+      }
     },
     "PE": {
       "price": 26.49,
@@ -882004,22 +883139,58 @@
     "US": {
       "price": 2.99,
       "currency": "USD",
-      "date": "2026-07-22"
+      "date": "2026-07-22",
+      "currentSale": {
+        "price": 2.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "MX": {
       "price": 56.49,
       "currency": "MXN",
-      "date": "2026-07-22"
+      "date": "2026-07-22",
+      "currentSale": {
+        "price": 56.49,
+        "currency": "MXN",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 56.49,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "BR": {
       "price": 16.24,
       "currency": "BRL",
-      "date": "2026-07-22"
+      "date": "2026-07-22",
+      "currentSale": {
+        "price": 16.24,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 16.24,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "CA": {
       "price": 4.24,
       "currency": "CAD",
-      "date": "2026-07-22"
+      "date": "2026-07-22",
+      "currentSale": {
+        "price": 4.24,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.24,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "CO": {
       "price": 11499,
@@ -882029,7 +883200,16 @@
     "AR": {
       "price": 4499.99,
       "currency": "ARS",
-      "date": "2026-07-22"
+      "date": "2026-07-22",
+      "currentSale": {
+        "price": 4499.99,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4499.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "PE": {
       "price": 10.49,
@@ -884752,22 +885932,58 @@
     "US": {
       "price": 1.99,
       "currency": "USD",
-      "date": "2026-07-23"
+      "date": "2026-07-23",
+      "currentSale": {
+        "price": 1.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 1.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-11T07:59:59Z"
+      }
     },
     "MX": {
       "price": 42.99,
       "currency": "MXN",
-      "date": "2026-07-23"
+      "date": "2026-07-23",
+      "currentSale": {
+        "price": 42.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 42.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-11T07:59:59Z"
+      }
     },
     "BR": {
       "price": 11.99,
       "currency": "BRL",
-      "date": "2026-07-23"
+      "date": "2026-07-23",
+      "currentSale": {
+        "price": 11.99,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 11.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-11T07:59:59Z"
+      }
     },
     "CA": {
       "price": 2.79,
       "currency": "CAD",
-      "date": "2026-07-23"
+      "date": "2026-07-23",
+      "currentSale": {
+        "price": 2.79,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.79,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-11T07:59:59Z"
+      }
     },
     "CO": {
       "price": 8600,
@@ -913418,22 +914634,58 @@
     "US": {
       "price": 14.99,
       "currency": "USD",
-      "date": "2026-11-26"
+      "date": "2026-11-26",
+      "currentSale": {
+        "price": 14.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 14.99,
+        "saleStart": "2026-11-26T17:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "MX": {
       "price": 275,
       "currency": "MXN",
-      "date": "2026-11-26"
+      "date": "2026-11-26",
+      "currentSale": {
+        "price": 275,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 275,
+        "saleStart": "2026-11-26T17:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "BR": {
       "price": 64.5,
       "currency": "BRL",
-      "date": "2026-11-26"
+      "date": "2026-11-26",
+      "currentSale": {
+        "price": 64.5,
+        "currency": "BRL",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 64.5,
+        "saleStart": "2026-11-26T17:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "CA": {
       "price": 19.49,
       "currency": "CAD",
-      "date": "2026-11-26"
+      "date": "2026-11-26",
+      "currentSale": {
+        "price": 19.49,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 19.49,
+        "saleStart": "2026-11-26T17:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "CO": {
       "price": 69594,
@@ -913443,7 +914695,16 @@
     "AR": {
       "price": 19995,
       "currency": "ARS",
-      "date": "2026-11-26"
+      "date": "2026-11-26",
+      "currentSale": {
+        "price": 19995,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 19995,
+        "saleStart": "2026-11-26T17:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "PE": {
       "price": 60,
@@ -931540,22 +932801,58 @@
     "US": {
       "price": 2.99,
       "currency": "USD",
-      "date": "2026-09-07"
+      "date": "2026-09-07",
+      "currentSale": {
+        "price": 2.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "MX": {
       "price": 52.79,
       "currency": "MXN",
-      "date": "2026-09-07"
+      "date": "2026-09-07",
+      "currentSale": {
+        "price": 52.79,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 52.79,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "BR": {
       "price": 14.99,
       "currency": "BRL",
-      "date": "2026-09-07"
+      "date": "2026-09-07",
+      "currentSale": {
+        "price": 14.99,
+        "currency": "BRL",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 14.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "CA": {
       "price": 4.19,
       "currency": "CAD",
-      "date": "2026-09-07"
+      "date": "2026-09-07",
+      "currentSale": {
+        "price": 4.19,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.19,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "CO": {
       "price": 10499,
@@ -931565,7 +932862,16 @@
     "AR": {
       "price": 4499.99,
       "currency": "ARS",
-      "date": "2026-09-07"
+      "date": "2026-09-07",
+      "currentSale": {
+        "price": 4499.99,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4499.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "PE": {
       "price": 10.49,
@@ -936633,22 +937939,58 @@
     "US": {
       "price": 1.99,
       "currency": "USD",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 1.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 1.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "MX": {
       "price": 42.99,
       "currency": "MXN",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 42.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 42.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "BR": {
       "price": 11.99,
       "currency": "BRL",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 11.99,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 11.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "CA": {
       "price": 2.79,
       "currency": "CAD",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 2.79,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.79,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "CO": {
       "price": 9500,
@@ -936658,7 +938000,16 @@
     "AR": {
       "price": 2799.99,
       "currency": "ARS",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 2799.99,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2799.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "PE": {
       "price": 7.49,
@@ -936723,22 +938074,58 @@
     "US": {
       "price": 2.99,
       "currency": "USD",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 2.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "MX": {
       "price": 56.99,
       "currency": "MXN",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 56.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 56.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "BR": {
       "price": 17.99,
       "currency": "BRL",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 17.99,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 17.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "CA": {
       "price": 4.19,
       "currency": "CAD",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 4.19,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.19,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "CO": {
       "price": 11999,
@@ -936748,7 +938135,16 @@
     "AR": {
       "price": 3899.99,
       "currency": "ARS",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 3899.99,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3899.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "PE": {
       "price": 11.99,
@@ -936840,22 +938236,58 @@
     "US": {
       "price": 2.99,
       "currency": "USD",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 2.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "MX": {
       "price": 53.88,
       "currency": "MXN",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 53.88,
+        "currency": "MXN",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 53.88,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "BR": {
       "price": 15.99,
       "currency": "BRL",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 16.09,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 15.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "CA": {
       "price": 3.99,
       "currency": "CAD",
-      "date": "2026-07-25"
+      "date": "2026-07-25",
+      "currentSale": {
+        "price": 4.11,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "CO": {
       "price": 11111,
@@ -936865,7 +938297,16 @@
     "AR": {
       "price": 4377.77,
       "currency": "ARS",
-      "date": "2026-10-21"
+      "date": "2026-10-21",
+      "currentSale": {
+        "price": 4377.77,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4377.77,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "PE": {
       "price": 9.99,
@@ -941281,22 +942722,58 @@
     "US": {
       "price": 2.99,
       "currency": "USD",
-      "date": "2026-09-07"
+      "date": "2026-09-07",
+      "currentSale": {
+        "price": 2.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "MX": {
       "price": 52.79,
       "currency": "MXN",
-      "date": "2026-09-07"
+      "date": "2026-09-07",
+      "currentSale": {
+        "price": 52.79,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 52.79,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "BR": {
       "price": 15.59,
       "currency": "BRL",
-      "date": "2026-09-07"
+      "date": "2026-09-07",
+      "currentSale": {
+        "price": 15.59,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 15.59,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "CA": {
       "price": 4.19,
       "currency": "CAD",
-      "date": "2026-09-07"
+      "date": "2026-09-07",
+      "currentSale": {
+        "price": 4.19,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.19,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "CO": {
       "price": 10199,
@@ -941306,7 +942783,16 @@
     "AR": {
       "price": 4499.99,
       "currency": "ARS",
-      "date": "2026-09-07"
+      "date": "2026-09-07",
+      "currentSale": {
+        "price": 4499.99,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4499.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "PE": {
       "price": 10.19,
@@ -941316,16 +942802,7 @@
     "JP": {
       "price": 479,
       "currency": "JPY",
-      "date": "2026-09-06",
-      "currentSale": {
-        "price": 479,
-        "currency": "JPY",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 479,
-        "saleStart": "2026-12-03T15:00:00Z",
-        "saleEnd": "2026-12-17T14:59:59Z"
-      }
+      "date": "2026-09-06"
     },
     "CH": {
       "price": 2.69,
@@ -941335,16 +942812,7 @@
     "PH": {
       "price": 185,
       "currency": "PHP",
-      "date": "2026-12-04",
-      "currentSale": {
-        "price": 185,
-        "currency": "PHP",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 185,
-        "saleStart": "2026-12-03T16:00:00Z",
-        "saleEnd": "2026-12-17T15:59:59Z"
-      }
+      "date": "2026-12-04"
     }
   },
   "razerwire-nanowars-deluxe-edition-switch": {
@@ -963867,16 +965335,7 @@
     "JP": {
       "price": 2980,
       "currency": "JPY",
-      "date": "2026-07-28",
-      "currentSale": {
-        "price": 2980,
-        "currency": "JPY",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 2980,
-        "saleStart": "2026-11-17T15:00:00Z",
-        "saleEnd": "2026-12-13T14:59:59Z"
-      }
+      "date": "2026-07-28"
     },
     "TH": {
       "price": 688,
@@ -963896,30 +965355,12 @@
     "HK": {
       "price": 148,
       "currency": "HKD",
-      "date": "2026-09-22",
-      "currentSale": {
-        "price": 148,
-        "currency": "HKD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 148,
-        "saleStart": "2026-11-17T16:00:00Z",
-        "saleEnd": "2026-12-13T15:59:59Z"
-      }
+      "date": "2026-09-22"
     },
     "PH": {
       "price": 1080,
       "currency": "PHP",
-      "date": "2026-11-17",
-      "currentSale": {
-        "price": 1080,
-        "currency": "PHP",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 1080,
-        "saleStart": "2026-11-17T16:00:00Z",
-        "saleEnd": "2026-12-13T15:59:59Z"
-      }
+      "date": "2026-11-17"
     },
     "CH": {
       "price": 19.95,
@@ -963991,16 +965432,7 @@
     "JP": {
       "price": 2980,
       "currency": "JPY",
-      "date": "2026-07-28",
-      "currentSale": {
-        "price": 2980,
-        "currency": "JPY",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 2980,
-        "saleStart": "2026-11-17T15:00:00Z",
-        "saleEnd": "2026-12-13T14:59:59Z"
-      }
+      "date": "2026-07-28"
     },
     "TH": {
       "price": 688,
@@ -964020,30 +965452,12 @@
     "HK": {
       "price": 148,
       "currency": "HKD",
-      "date": "2026-09-22",
-      "currentSale": {
-        "price": 148,
-        "currency": "HKD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 148,
-        "saleStart": "2026-11-17T16:00:00Z",
-        "saleEnd": "2026-12-13T15:59:59Z"
-      }
+      "date": "2026-09-22"
     },
     "PH": {
       "price": 1080,
       "currency": "PHP",
-      "date": "2026-11-17",
-      "currentSale": {
-        "price": 1080,
-        "currency": "PHP",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 1080,
-        "saleStart": "2026-11-17T16:00:00Z",
-        "saleEnd": "2026-12-13T15:59:59Z"
-      }
+      "date": "2026-11-17"
     },
     "CH": {
       "price": 19.95,
@@ -982850,7 +984264,16 @@
     "US": {
       "price": 2.49,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 2.49,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 12.49,
@@ -982860,12 +984283,35 @@
     "CA": {
       "price": 3.49,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 3.49,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "PE": {
       "price": 8.49,
       "currency": "PEN",
       "date": "2026-08-14"
+    },
+    "MX": {
+      "price": 45,
+      "currency": "MXN",
+      "date": "2026-12-04",
+      "currentSale": {
+        "price": 45,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     }
   },
   "get-fit-mens-fitness-switch": {
@@ -982911,22 +984357,58 @@
     "US": {
       "price": 4.99,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 4.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 74.99,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 74.99,
+        "currency": "MXN",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 74.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 24.99,
       "currency": "BRL",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 24.99,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 24.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CA": {
       "price": 6.99,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 6.99,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 6.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 17499,
@@ -982982,22 +984464,58 @@
     "US": {
       "price": 4.99,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 4.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 74.99,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 74.99,
+        "currency": "MXN",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 74.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 24.99,
       "currency": "BRL",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 24.99,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 24.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CA": {
       "price": 6.99,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 6.99,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 6.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 17499,
@@ -983048,7 +984566,16 @@
     "US": {
       "price": 2.49,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 2.49,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 12.49,
@@ -983058,12 +984585,30 @@
     "CA": {
       "price": 3.49,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 3.49,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 44.5,
       "currency": "MXN",
-      "date": "2026-10-01"
+      "date": "2026-10-01",
+      "currentSale": {
+        "price": 45,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 44.5,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     }
   },
   "formula-legends-switch": {
@@ -983457,22 +985002,58 @@
     "US": {
       "price": 4.99,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 4.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 99.5,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 99.5,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 99.5,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 24.99,
       "currency": "BRL",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 24.99,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 24.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CA": {
       "price": 6.99,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 6.99,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 6.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 19999,
@@ -983528,22 +985109,58 @@
     "US": {
       "price": 12.49,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 12.49,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 12.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 249.5,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 249.5,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 249.5,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 62.49,
       "currency": "BRL",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 62.49,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 62.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CA": {
       "price": 14.99,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 14.99,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 14.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 49999,
@@ -983599,17 +985216,44 @@
     "US": {
       "price": 4.99,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 4.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 99.5,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 99.5,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 99.5,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CA": {
       "price": 7.49,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 7.49,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 7.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     }
   },
   "antarctica-88-switch": {
@@ -983650,22 +985294,58 @@
     "US": {
       "price": 2.99,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 2.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 49.99,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 49.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 49.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 14.99,
       "currency": "BRL",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 14.99,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 14.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CA": {
       "price": 4.99,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 4.99,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 9999,
@@ -983721,17 +985401,44 @@
     "US": {
       "price": 4.99,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 4.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 99.5,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 99.5,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 99.5,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CA": {
       "price": 6.49,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 6.49,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 6.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     }
   },
   "beyond-memories-tales-from-the-heart-switch": {
@@ -983777,22 +985484,58 @@
     "US": {
       "price": 5.99,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 5.99,
+        "currency": "USD",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 5.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 130,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 130,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 130,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 36.65,
       "currency": "BRL",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 36.65,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 36.65,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CA": {
       "price": 9,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 9,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 9,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 27837,
@@ -983848,22 +985591,58 @@
     "US": {
       "price": 4.99,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 4.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 99.5,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 99.5,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 99.5,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 24.99,
       "currency": "BRL",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 24.99,
+        "currency": "BRL",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 24.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CA": {
       "price": 7.49,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 7.49,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 7.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 24999,
@@ -983919,22 +985698,58 @@
     "US": {
       "price": 5.99,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 5.99,
+        "currency": "USD",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 5.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 130.99,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 130.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 130.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 38.49,
       "currency": "BRL",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 38.49,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 38.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CA": {
       "price": 9.49,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 9.49,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 9.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 28202,
@@ -983990,22 +985805,58 @@
     "US": {
       "price": 4.99,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 4.99,
+        "currency": "USD",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 109.5,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 109.5,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 109.5,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 32.5,
       "currency": "BRL",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 32.5,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 32.5,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CA": {
       "price": 7.99,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 7.99,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 7.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 24000,
@@ -984061,12 +985912,30 @@
     "US": {
       "price": 2.49,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 2.49,
+        "currency": "USD",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 55,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 55,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 55,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 15.99,
@@ -984076,7 +985945,16 @@
     "CA": {
       "price": 3.99,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 3.99,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 11750,
@@ -984132,12 +986010,30 @@
     "US": {
       "price": 4.99,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 4.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 61.99,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 61.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 61.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 16.49,
@@ -984147,7 +986043,16 @@
     "CA": {
       "price": 6.49,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 6.49,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 6.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 13000,
@@ -984203,12 +986108,30 @@
     "US": {
       "price": 4.99,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 4.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 61.99,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 61.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 61.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 16.49,
@@ -984218,7 +986141,16 @@
     "CA": {
       "price": 6.49,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 6.49,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 6.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 13000,
@@ -984274,12 +986206,30 @@
     "US": {
       "price": 3.49,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 3.49,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 49.5,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 49.5,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 49.5,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 14.5,
@@ -984289,7 +986239,16 @@
     "CA": {
       "price": 4.99,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 4.99,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 9999,
@@ -984345,22 +986304,58 @@
     "US": {
       "price": 7.49,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 7.49,
+        "currency": "USD",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 7.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 163.49,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 163.49,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 163.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 47.99,
       "currency": "BRL",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 47.99,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 47.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CA": {
       "price": 11.74,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 11.74,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 11.74,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 35252,
@@ -984416,22 +986411,58 @@
     "US": {
       "price": 4.99,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 4.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 99.5,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 99.5,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 99.5,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 24.99,
       "currency": "BRL",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 24.99,
+        "currency": "BRL",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 24.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CA": {
       "price": 7.49,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 7.49,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 7.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 24999,
@@ -984487,22 +986518,58 @@
     "US": {
       "price": 3.49,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 3.49,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 75,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 75,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 75,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 21.5,
       "currency": "BRL",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 21.5,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 21.5,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CA": {
       "price": 4.99,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 4.99,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 16150,
@@ -984558,22 +986625,58 @@
     "US": {
       "price": 4.99,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 4.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 89.5,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 89.5,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 89.5,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 24.99,
       "currency": "BRL",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 24.99,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 24.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CA": {
       "price": 6.99,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 6.99,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 6.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 19500,
@@ -984629,22 +986732,58 @@
     "US": {
       "price": 4.99,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 4.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 99.5,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 99.5,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 99.5,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 24.99,
       "currency": "BRL",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 24.99,
+        "currency": "BRL",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 24.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CA": {
       "price": 7.49,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 7.49,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 7.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 24999,
@@ -984700,22 +986839,58 @@
     "US": {
       "price": 4.99,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 4.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 99.5,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 99.5,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 99.5,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 24.99,
       "currency": "BRL",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 24.99,
+        "currency": "BRL",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 24.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CA": {
       "price": 7.49,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 7.49,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 7.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 24999,
@@ -1002025,17 +1004200,44 @@
     "US": {
       "price": 3.99,
       "currency": "USD",
-      "date": "2026-07-31"
+      "date": "2026-07-31",
+      "currentSale": {
+        "price": 3.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "MX": {
       "price": 68.91,
       "currency": "MXN",
-      "date": "2026-07-31"
+      "date": "2026-07-31",
+      "currentSale": {
+        "price": 68.91,
+        "currency": "MXN",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 68.91,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CA": {
       "price": 5.47,
       "currency": "CAD",
-      "date": "2026-07-31"
+      "date": "2026-07-31",
+      "currentSale": {
+        "price": 5.47,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 5.47,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-26T07:59:59Z"
+      }
     },
     "CO": {
       "price": 14737,
@@ -1003808,12 +1006010,30 @@
     "US": {
       "price": 2.99,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 2.99,
+        "currency": "USD",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 65,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 65,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 65,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 19.99,
@@ -1003823,7 +1006043,16 @@
     "CA": {
       "price": 4.99,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 4.99,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 13450,
@@ -1003865,12 +1006094,30 @@
     "US": {
       "price": 1.99,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 1.99,
+        "currency": "USD",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 1.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 43.49,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 45,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 43.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 12.49,
@@ -1003880,7 +1006127,16 @@
     "CA": {
       "price": 2.99,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 2.99,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "PE": {
       "price": 7.99,
@@ -1003912,22 +1006168,58 @@
     "US": {
       "price": 7.49,
       "currency": "USD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 7.49,
+        "currency": "USD",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 7.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 162.5,
       "currency": "MXN",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 162.5,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 162.5,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 47.49,
       "currency": "BRL",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 47.49,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 47.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CA": {
       "price": 12,
       "currency": "CAD",
-      "date": "2026-08-14"
+      "date": "2026-08-14",
+      "currentSale": {
+        "price": 12,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 12,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 35450,
@@ -1006465,22 +1008757,58 @@
     "US": {
       "price": 3.99,
       "currency": "USD",
-      "date": "2026-07-30"
+      "date": "2026-07-30",
+      "currentSale": {
+        "price": 3.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "MX": {
       "price": 60,
       "currency": "MXN",
-      "date": "2026-07-30"
+      "date": "2026-07-30",
+      "currentSale": {
+        "price": 60,
+        "currency": "MXN",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 60,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "BR": {
       "price": 19.8,
       "currency": "BRL",
-      "date": "2026-07-30"
+      "date": "2026-07-30",
+      "currentSale": {
+        "price": 19.8,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 19.8,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CA": {
       "price": 4.99,
       "currency": "CAD",
-      "date": "2026-07-30"
+      "date": "2026-07-30",
+      "currentSale": {
+        "price": 4.99,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-21T07:59:59Z"
+      }
     },
     "CO": {
       "price": 15000,
@@ -1017789,17 +1020117,44 @@
     "US": {
       "price": 14.99,
       "currency": "USD",
-      "date": "2026-11-26"
+      "date": "2026-11-26",
+      "currentSale": {
+        "price": 14.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 14.99,
+        "saleStart": "2026-11-26T17:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "MX": {
       "price": 153.74,
       "currency": "MXN",
-      "date": "2026-11-26"
+      "date": "2026-11-26",
+      "currentSale": {
+        "price": 153.74,
+        "currency": "MXN",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 153.74,
+        "saleStart": "2026-11-26T17:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     },
     "CA": {
       "price": 19.49,
       "currency": "CAD",
-      "date": "2026-11-26"
+      "date": "2026-11-26",
+      "currentSale": {
+        "price": 19.49,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 19.49,
+        "saleStart": "2026-11-26T17:00:00Z",
+        "saleEnd": "2026-12-18T07:59:59Z"
+      }
     }
   },
   "speedway-turbo-car-racing-challenge-winning-line-switch": {
@@ -1037699,86 +1040054,32 @@
     "US": {
       "price": 2.99,
       "currency": "USD",
-      "date": "2026-09-21",
-      "currentSale": {
-        "price": 6.99,
-        "currency": "USD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 2.99,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-09-21"
     },
     "MX": {
       "price": 42.99,
       "currency": "MXN",
-      "date": "2026-09-21",
-      "currentSale": {
-        "price": 42.99,
-        "currency": "MXN",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 42.99,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-09-21"
     },
     "BR": {
       "price": 11.99,
       "currency": "BRL",
-      "date": "2026-09-21",
-      "currentSale": {
-        "price": 11.99,
-        "currency": "BRL",
-        "status": "matches_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 11.99,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-09-21"
     },
     "CA": {
       "price": 3.89,
       "currency": "CAD",
-      "date": "2026-09-21",
-      "currentSale": {
-        "price": 9.09,
-        "currency": "CAD",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 3.89,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-09-21"
     },
     "CO": {
       "price": 8600,
       "currency": "COP",
-      "date": "2026-09-21",
-      "currentSale": {
-        "price": 10675,
-        "currency": "COP",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 8600,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-09-21"
     },
     "PE": {
       "price": 7.49,
       "currency": "PEN",
-      "date": "2026-09-21",
-      "currentSale": {
-        "price": 9.44,
-        "currency": "PEN",
-        "status": "not_low",
-        "statusRule": "global_php_v5",
-        "historicPrice": 7.49,
-        "saleStart": "2026-11-12T16:00:00Z",
-        "saleEnd": "2026-12-04T15:59:59Z"
-      }
+      "date": "2026-09-21"
     },
     "ZA": {
       "price": 50.85,
@@ -1165638,22 +1167939,58 @@
     "US": {
       "price": 4.99,
       "currency": "USD",
-      "date": "2026-08-17"
+      "date": "2026-08-17",
+      "currentSale": {
+        "price": 4.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.99,
+        "saleStart": "2026-12-03T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "MX": {
       "price": 84.99,
       "currency": "MXN",
-      "date": "2026-08-17"
+      "date": "2026-08-17",
+      "currentSale": {
+        "price": 84.99,
+        "currency": "MXN",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 84.99,
+        "saleStart": "2026-12-03T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "BR": {
       "price": 24.99,
       "currency": "BRL",
-      "date": "2026-08-17"
+      "date": "2026-08-17",
+      "currentSale": {
+        "price": 24.99,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 24.99,
+        "saleStart": "2026-12-03T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "CA": {
       "price": 6.99,
       "currency": "CAD",
-      "date": "2026-08-17"
+      "date": "2026-08-17",
+      "currentSale": {
+        "price": 6.99,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 6.99,
+        "saleStart": "2026-12-03T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "CO": {
       "price": 19999,
@@ -1165663,7 +1168000,16 @@
     "AR": {
       "price": 4499.5,
       "currency": "ARS",
-      "date": "2026-08-17"
+      "date": "2026-08-17",
+      "currentSale": {
+        "price": 4499.5,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4499.5,
+        "saleStart": "2026-12-03T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "PE": {
       "price": 18.99,
@@ -1170211,22 +1172557,58 @@
     "US": {
       "price": 2.99,
       "currency": "USD",
-      "date": "2026-08-18"
+      "date": "2026-08-18",
+      "currentSale": {
+        "price": 2.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "MX": {
       "price": 55.9,
       "currency": "MXN",
-      "date": "2026-08-18"
+      "date": "2026-08-18",
+      "currentSale": {
+        "price": 55.9,
+        "currency": "MXN",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 55.9,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "BR": {
       "price": 16.5,
       "currency": "BRL",
-      "date": "2026-08-18"
+      "date": "2026-08-18",
+      "currentSale": {
+        "price": 16.5,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 16.5,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CA": {
       "price": 4.1,
       "currency": "CAD",
-      "date": "2026-08-18"
+      "date": "2026-08-18",
+      "currentSale": {
+        "price": 4.1,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.1,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CO": {
       "price": 12550,
@@ -1222643,7 +1225025,7 @@
       "currentSale": {
         "price": 14.39,
         "currency": "PLN",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "global_php_v5",
         "historicPrice": 26.99,
         "saleStart": "2026-12-03T14:00:00Z",
@@ -1222651,24 +1225033,60 @@
       }
     },
     "US": {
-      "price": 7.49,
+      "price": 3.99,
       "currency": "USD",
-      "date": "2026-09-03"
+      "date": "2026-12-04",
+      "currentSale": {
+        "price": 3.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 7.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-31T07:59:59Z"
+      }
     },
     "MX": {
-      "price": 126.75,
+      "price": 67.6,
       "currency": "MXN",
-      "date": "2026-09-03"
+      "date": "2026-12-04",
+      "currentSale": {
+        "price": 67.6,
+        "currency": "MXN",
+        "status": "new_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 126.75,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-31T07:59:59Z"
+      }
     },
     "BR": {
-      "price": 38.99,
+      "price": 20.79,
       "currency": "BRL",
-      "date": "2026-09-03"
+      "date": "2026-12-04",
+      "currentSale": {
+        "price": 20.79,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 38.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-31T07:59:59Z"
+      }
     },
     "CA": {
-      "price": 10.49,
+      "price": 5.59,
       "currency": "CAD",
-      "date": "2026-09-03"
+      "date": "2026-12-04",
+      "currentSale": {
+        "price": 5.59,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 10.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-31T07:59:59Z"
+      }
     },
     "CO": {
       "price": 23925,
@@ -1222676,9 +1225094,18 @@
       "date": "2026-09-03"
     },
     "AR": {
-      "price": 11249.25,
+      "price": 5999.6,
       "currency": "ARS",
-      "date": "2026-09-03"
+      "date": "2026-12-04",
+      "currentSale": {
+        "price": 5999.6,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 11249.25,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-31T07:59:59Z"
+      }
     },
     "PE": {
       "price": 25.49,
@@ -1232846,22 +1235273,58 @@
     "US": {
       "price": 1.99,
       "currency": "USD",
-      "date": "2026-09-05"
+      "date": "2026-09-05",
+      "currentSale": {
+        "price": 1.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 1.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "MX": {
       "price": 42.99,
       "currency": "MXN",
-      "date": "2026-09-05"
+      "date": "2026-09-05",
+      "currentSale": {
+        "price": 42.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 42.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "BR": {
       "price": 11.99,
       "currency": "BRL",
-      "date": "2026-09-05"
+      "date": "2026-09-05",
+      "currentSale": {
+        "price": 11.99,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 11.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CA": {
       "price": 2.79,
       "currency": "CAD",
-      "date": "2026-09-05"
+      "date": "2026-09-05",
+      "currentSale": {
+        "price": 2.79,
+        "currency": "CAD",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.79,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CO": {
       "price": 9500,
@@ -1232871,7 +1235334,16 @@
     "AR": {
       "price": 2799.99,
       "currency": "ARS",
-      "date": "2026-09-05"
+      "date": "2026-09-05",
+      "currentSale": {
+        "price": 2799.99,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2799.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "PE": {
       "price": 7.49,
@@ -1235366,22 +1237838,58 @@
     "US": {
       "price": 1.99,
       "currency": "USD",
-      "date": "2026-09-07"
+      "date": "2026-09-07",
+      "currentSale": {
+        "price": 1.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 1.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "MX": {
       "price": 42.99,
       "currency": "MXN",
-      "date": "2026-09-07"
+      "date": "2026-09-07",
+      "currentSale": {
+        "price": 42.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 42.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "BR": {
       "price": 11.99,
       "currency": "BRL",
-      "date": "2026-09-07"
+      "date": "2026-09-07",
+      "currentSale": {
+        "price": 11.99,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 11.99,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CA": {
       "price": 2.79,
       "currency": "CAD",
-      "date": "2026-09-07"
+      "date": "2026-09-07",
+      "currentSale": {
+        "price": 2.79,
+        "currency": "CAD",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.79,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-19T07:59:59Z"
+      }
     },
     "CO": {
       "price": 9500,
@@ -1326823,22 +1329331,58 @@
     "US": {
       "price": 4.89,
       "currency": "USD",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 4.89,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4.89,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "MX": {
       "price": 98,
       "currency": "MXN",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 98,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 98,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "BR": {
       "price": 28,
       "currency": "BRL",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 28,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 28,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "CA": {
       "price": 6.99,
       "currency": "CAD",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 6.99,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 6.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "CO": {
       "price": 21000,
@@ -1326848,7 +1329392,16 @@
     "AR": {
       "price": 4970,
       "currency": "ARS",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 4970,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 4970,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "PE": {
       "price": 17.85,
@@ -1328497,22 +1331050,58 @@
     "US": {
       "price": 9.79,
       "currency": "USD",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 9.79,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 9.79,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-24T07:59:59Z"
+      }
     },
     "MX": {
       "price": 170.71,
       "currency": "MXN",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 170.71,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 170.71,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-24T07:59:59Z"
+      }
     },
     "BR": {
       "price": 49.29,
       "currency": "BRL",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 49.29,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 49.29,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-24T07:59:59Z"
+      }
     },
     "CA": {
       "price": 13.18,
       "currency": "CAD",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 13.18,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 13.18,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-24T07:59:59Z"
+      }
     },
     "CO": {
       "price": 39779,
@@ -1328522,7 +1331111,16 @@
     "AR": {
       "price": 3427.91,
       "currency": "ARS",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 3427.91,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3427.91,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-24T07:59:59Z"
+      }
     },
     "PE": {
       "price": 37.1,
@@ -1328592,22 +1331190,58 @@
     "US": {
       "price": 6.99,
       "currency": "USD",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 6.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 6.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-24T07:59:59Z"
+      }
     },
     "MX": {
       "price": 116.68,
       "currency": "MXN",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 116.68,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 116.68,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-24T07:59:59Z"
+      }
     },
     "BR": {
       "price": 34.79,
       "currency": "BRL",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 34.79,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 34.79,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-24T07:59:59Z"
+      }
     },
     "CA": {
       "price": 9.47,
       "currency": "CAD",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 9.47,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 9.47,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-24T07:59:59Z"
+      }
     },
     "CO": {
       "price": 27216,
@@ -1328617,7 +1331251,16 @@
     "AR": {
       "price": 5943.8,
       "currency": "ARS",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 5943.8,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 5943.8,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-24T07:59:59Z"
+      }
     },
     "PE": {
       "price": 25.38,
@@ -1328687,22 +1331330,58 @@
     "US": {
       "price": 9.79,
       "currency": "USD",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 9.79,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 9.79,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-24T07:59:59Z"
+      }
     },
     "MX": {
       "price": 170.71,
       "currency": "MXN",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 170.71,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 170.71,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-24T07:59:59Z"
+      }
     },
     "BR": {
       "price": 49.29,
       "currency": "BRL",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 49.29,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 49.29,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-24T07:59:59Z"
+      }
     },
     "CA": {
       "price": 13.18,
       "currency": "CAD",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 13.18,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 13.18,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-24T07:59:59Z"
+      }
     },
     "CO": {
       "price": 39779,
@@ -1328712,7 +1331391,16 @@
     "AR": {
       "price": 3427.91,
       "currency": "ARS",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 3427.91,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3427.91,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-24T07:59:59Z"
+      }
     },
     "PE": {
       "price": 37.1,
@@ -1328782,22 +1331470,58 @@
     "US": {
       "price": 9.79,
       "currency": "USD",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 9.79,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 9.79,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-24T07:59:59Z"
+      }
     },
     "MX": {
       "price": 170.71,
       "currency": "MXN",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 170.71,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 170.71,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-24T07:59:59Z"
+      }
     },
     "BR": {
       "price": 49.29,
       "currency": "BRL",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 49.29,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 49.29,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-24T07:59:59Z"
+      }
     },
     "CA": {
       "price": 13.18,
       "currency": "CAD",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 13.18,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 13.18,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-24T07:59:59Z"
+      }
     },
     "CO": {
       "price": 39779,
@@ -1328807,7 +1331531,16 @@
     "AR": {
       "price": 3427.91,
       "currency": "ARS",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 3427.91,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3427.91,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-24T07:59:59Z"
+      }
     },
     "PE": {
       "price": 37.1,
@@ -1334266,22 +1336999,58 @@
     "US": {
       "price": 6.99,
       "currency": "USD",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 6.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 6.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "MX": {
       "price": 132.99,
       "currency": "MXN",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 132.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 132.99,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "BR": {
       "price": 38.49,
       "currency": "BRL",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 38.49,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 38.49,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "CA": {
       "price": 9.79,
       "currency": "CAD",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 9.79,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 9.79,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "CO": {
       "price": 27790,
@@ -1334291,7 +1337060,16 @@
     "AR": {
       "price": 9544.5,
       "currency": "ARS",
-      "date": "2026-10-15"
+      "date": "2026-10-15",
+      "currentSale": {
+        "price": 9544.5,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 9544.5,
+        "saleStart": "2026-12-04T17:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
     },
     "PE": {
       "price": 24.5,
@@ -1442942,6 +1445720,78 @@
         "historicPrice": null,
         "saleStart": "2026-12-03T17:00:00Z",
         "saleEnd": "2026-12-28T07:59:59Z"
+      }
+    }
+  },
+  "cozy-rooms-collection-5in1-switch": {
+    "US": {
+      "price": 3.99,
+      "currency": "USD",
+      "date": "2026-12-04",
+      "currentSale": {
+        "price": 3.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
+    },
+    "MX": {
+      "price": 73.63,
+      "currency": "MXN",
+      "date": "2026-12-04",
+      "currentSale": {
+        "price": 73.63,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
+    },
+    "BR": {
+      "price": 20.14,
+      "currency": "BRL",
+      "date": "2026-12-04",
+      "currentSale": {
+        "price": 20.14,
+        "currency": "BRL",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
+    },
+    "CA": {
+      "price": 5.62,
+      "currency": "CAD",
+      "date": "2026-12-04",
+      "currentSale": {
+        "price": 5.62,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
+      }
+    },
+    "AR": {
+      "price": 6095.68,
+      "currency": "ARS",
+      "date": "2026-12-04",
+      "currentSale": {
+        "price": 6095.68,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-12-04T08:00:00Z",
+        "saleEnd": "2026-12-25T07:59:59Z"
       }
     }
   }
