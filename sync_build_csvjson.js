@@ -129,7 +129,20 @@ function attachPricesFromCache(merged, priceCache) {
 
   for (const row of priceCache || []) {
     const key = row.key || getEntryKey(row);
-    if (key) priceByKey.set(key, row.prices || {});
+    if (!key) continue;
+
+    const mergedPrices = priceByKey.get(key) || {};
+    for (const [country, price] of Object.entries(row.prices || {})) {
+      const current = mergedPrices[country];
+
+      // A catalog slug can occur more than once (for example, an active US
+      // record and an inactive EU record). Never let a later no-sale copy
+      // erase an active regional discount from an earlier copy.
+      if (!current || isCurrentlyDiscounted(price) || !isCurrentlyDiscounted(current)) {
+        mergedPrices[country] = price;
+      }
+    }
+    priceByKey.set(key, mergedPrices);
   }
 
   for (const g of merged) {

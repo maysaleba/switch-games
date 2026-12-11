@@ -47,7 +47,7 @@ test('sync refreshes HLTB fields for new and unchanged rows on every run', (t) =
   fs.mkdirSync(path.join(dir, 'output'));
   const write = (name, value) => fs.writeFileSync(path.join(dir, name), JSON.stringify(value));
   write('output/merged_enriched.json', [{ title: 'Example Game Deluxe Edition', urlKey: 'example-switch', active_in_base: true }]);
-  write('output/merged_enriched_with_prices.json', [{ key: 'example-switch', prices: { US: { sale: '10', regular: '20', sale_end: '2026-12-01' } } }]);
+  write('output/merged_enriched_with_prices.json', [{ key: 'example-switch', prices: { US: { sale: '10', regular: '20', sale_end: '2099-12-01' } } }]);
   write('remote.json', []);
   const hltb = [{ game_id: 5, game_name: 'Example Game', comp_main: 3600, comp_plus: 7200, comp_100: 10800 }];
   const preload = path.join(dir, 'mock-https.js');

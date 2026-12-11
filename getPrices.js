@@ -56,13 +56,51 @@ const ACTIVE_COUNTRIES = new Set(
 // ---------- helpers ----------
 const sleep = (ms) => new Promise(res => setTimeout(res, ms));
 
+function saleStillActive(entry, country) {
+  const p = entry?.prices?.[country];
+
+  if (!p) return false;
+  if (p.sale == null || p.sale === '') return false;
+  if (!p.sale_end) return false;
+
+  const end = new Date(p.sale_end);
+  if (Number.isNaN(end.getTime())) return false;
+
+  return end > new Date();
+}
+
+function mergePriceMaps(existing = {}, incoming = {}) {
+  const merged = { ...existing };
+
+  for (const [country, price] of Object.entries(incoming || {})) {
+    const current = merged[country];
+    const currentActive = saleStillActive({ prices: { [country]: current } }, country);
+    const incomingActive = saleStillActive({ prices: { [country]: price } }, country);
+
+    if (!current || incomingActive || !currentActive) {
+      merged[country] = price;
+    }
+  }
+
+  return merged;
+}
+
 function toPriceCache(entries) {
-  return entries
-    .map(entry => ({
-      key: getEntryKey(entry),
-      prices: entry.prices || {}
-    }))
-    .filter(x => x.key && Object.keys(x.prices).length > 0);
+  const byKey = new Map();
+
+  for (const entry of entries) {
+    if (entry.active_in_base !== true) continue;
+
+    const key = getEntryKey(entry);
+    if (!key || Object.keys(entry.prices || {}).length === 0) continue;
+
+    byKey.set(key, {
+      key,
+      prices: mergePriceMaps(byKey.get(key)?.prices, entry.prices)
+    });
+  }
+
+  return Array.from(byKey.values());
 }
 
 function loadJsonArraySafe(filePath) {
@@ -96,35 +134,29 @@ function hydratePreviousPrices(entries) {
 
   for (const old of previous) {
     const key = old.key || getEntryKey(old);
-    if (key) previousByKey.set(key, old);
+    if (!key) continue;
+
+    previousByKey.set(key, {
+      ...old,
+      prices: mergePriceMaps(previousByKey.get(key)?.prices, old.prices)
+    });
   }
 
   let copied = 0;
 
   for (const entry of entries) {
+    if (entry.active_in_base !== true) continue;
+
     const key = getEntryKey(entry);
     const old = previousByKey.get(key);
 
     if (old?.prices) {
-      entry.prices = { ...old.prices, ...(entry.prices || {}) };
+      entry.prices = mergePriceMaps(old.prices, entry.prices);
       copied++;
     }
   }
 
   console.log(`♻️ Reused previous prices for ${copied}/${entries.length} entries`);
-}
-
-function saleStillActive(entry, country) {
-  const p = entry?.prices?.[country];
-
-  if (!p) return false;
-  if (p.sale == null || p.sale === '') return false;
-  if (!p.sale_end) return false;
-
-  const end = new Date(p.sale_end);
-  if (Number.isNaN(end.getTime())) return false;
-
-  return end > new Date();
 }
 
 /** Simple promise pool for running tasks with limited concurrency */
