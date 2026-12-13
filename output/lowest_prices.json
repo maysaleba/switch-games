@@ -1040389,7 +1040389,16 @@
     "JP": {
       "price": 980,
       "currency": "JPY",
-      "date": "2026-12-11"
+      "date": "2026-12-11",
+      "currentSale": {
+        "price": 980,
+        "currency": "JPY",
+        "status": "matches_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 980,
+        "saleStart": "2026-12-10T15:00:00Z",
+        "saleEnd": "2027-01-03T14:59:59Z"
+      }
     },
     "US": {
       "price": 13.29,
@@ -1443483,7 +1443492,7 @@
       "currentSale": {
         "price": 52,
         "currency": "BRL",
-        "status": "new_low",
+        "status": "not_low",
         "statusRule": "global_php_v5",
         "historicPrice": 55.25,
         "saleStart": "2026-12-11T08:00:00Z",
@@ -1443502,6 +1443511,20 @@
         "historicPrice": 21.24,
         "saleStart": "2026-12-11T08:00:00Z",
         "saleEnd": "2027-01-02T07:59:59Z"
+      }
+    },
+    "PH": {
+      "price": 480,
+      "currency": "PHP",
+      "date": "2026-12-13",
+      "currentSale": {
+        "price": 480,
+        "currency": "PHP",
+        "status": "unknown",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-12-12T22:00:00Z",
+        "saleEnd": "2027-01-03T15:59:59Z"
       }
     }
   },
@@ -1504549,6 +1504572,20 @@
         "historicPrice": null,
         "saleStart": "2026-12-12T16:00:00Z",
         "saleEnd": "2026-12-31T15:59:59Z"
+      }
+    },
+    "JP": {
+      "price": 4604,
+      "currency": "JPY",
+      "date": "2026-12-13",
+      "currentSale": {
+        "price": 4604,
+        "currency": "JPY",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-12-12T15:00:00Z",
+        "saleEnd": "2026-12-31T14:59:59Z"
       }
     }
   },
