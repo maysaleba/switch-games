@@ -612657,19 +612657,46 @@
   },
   "nyan-nyan-nyan-nyan-nyan-switch": {
     "US": {
-      "price": 2.39,
+      "price": 1.99,
       "currency": "USD",
-      "date": "2026-07-08"
+      "date": "2026-12-14",
+      "currentSale": {
+        "price": 1.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2.39,
+        "saleStart": "2026-12-13T17:00:00Z",
+        "saleEnd": "2027-01-04T07:59:59Z"
+      }
     },
     "BR": {
       "price": 11.99,
       "currency": "BRL",
-      "date": "2026-07-08"
+      "date": "2026-07-08",
+      "currentSale": {
+        "price": 11.99,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 11.99,
+        "saleStart": "2026-12-13T17:00:00Z",
+        "saleEnd": "2027-01-04T07:59:59Z"
+      }
     },
     "CA": {
-      "price": 3.23,
+      "price": 2.79,
       "currency": "CAD",
-      "date": "2026-07-08"
+      "date": "2026-12-14",
+      "currentSale": {
+        "price": 2.79,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 3.23,
+        "saleStart": "2026-12-13T17:00:00Z",
+        "saleEnd": "2027-01-04T07:59:59Z"
+      }
     },
     "CO": {
       "price": 8994,
@@ -612712,14 +612739,32 @@
       "date": "2026-08-27"
     },
     "MX": {
-      "price": 44.99,
+      "price": 42.99,
       "currency": "MXN",
-      "date": "2026-08-29"
+      "date": "2026-12-14",
+      "currentSale": {
+        "price": 42.99,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 44.99,
+        "saleStart": "2026-12-13T17:00:00Z",
+        "saleEnd": "2027-01-04T07:59:59Z"
+      }
     },
     "AR": {
-      "price": 2999,
+      "price": 2799.99,
       "currency": "ARS",
-      "date": "2026-08-29"
+      "date": "2026-12-14",
+      "currentSale": {
+        "price": 2799.99,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 2999,
+        "saleStart": "2026-12-13T17:00:00Z",
+        "saleEnd": "2027-01-04T07:59:59Z"
+      }
     },
     "CH": {
       "price": 1.1,
@@ -1417843,17 +1417888,44 @@
     "US": {
       "price": 13.59,
       "currency": "USD",
-      "date": "2026-10-16"
+      "date": "2026-10-16",
+      "currentSale": {
+        "price": 16.99,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 13.59,
+        "saleStart": "2026-12-13T15:00:00Z",
+        "saleEnd": "2026-12-27T07:59:59Z"
+      }
     },
     "MX": {
       "price": 237.6,
       "currency": "MXN",
-      "date": "2026-10-16"
+      "date": "2026-10-16",
+      "currentSale": {
+        "price": 297,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 237.6,
+        "saleStart": "2026-12-13T15:00:00Z",
+        "saleEnd": "2026-12-27T07:59:59Z"
+      }
     },
     "CA": {
       "price": 17.99,
       "currency": "CAD",
-      "date": "2026-10-16"
+      "date": "2026-10-16",
+      "currentSale": {
+        "price": 22.49,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": 17.99,
+        "saleStart": "2026-12-13T15:00:00Z",
+        "saleEnd": "2026-12-27T07:59:59Z"
+      }
     }
   },
   "the-royal-writ-switch": {
@@ -1514769,6 +1514841,76 @@
         "historicPrice": null,
         "saleStart": "2026-12-03T14:00:00Z",
         "saleEnd": "2026-12-20T22:59:59Z"
+      }
+    },
+    "US": {
+      "price": 2.49,
+      "currency": "USD",
+      "date": "2026-12-14",
+      "currentSale": {
+        "price": 2.49,
+        "currency": "USD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-12-13T17:00:00Z",
+        "saleEnd": "2027-01-05T07:59:59Z"
+      }
+    },
+    "MX": {
+      "price": 49.75,
+      "currency": "MXN",
+      "date": "2026-12-14",
+      "currentSale": {
+        "price": 49.75,
+        "currency": "MXN",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-12-13T17:00:00Z",
+        "saleEnd": "2027-01-05T07:59:59Z"
+      }
+    },
+    "BR": {
+      "price": 12.49,
+      "currency": "BRL",
+      "date": "2026-12-14",
+      "currentSale": {
+        "price": 12.49,
+        "currency": "BRL",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-12-13T17:00:00Z",
+        "saleEnd": "2027-01-05T07:59:59Z"
+      }
+    },
+    "CA": {
+      "price": 3.49,
+      "currency": "CAD",
+      "date": "2026-12-14",
+      "currentSale": {
+        "price": 3.49,
+        "currency": "CAD",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-12-13T17:00:00Z",
+        "saleEnd": "2027-01-05T07:59:59Z"
+      }
+    },
+    "AR": {
+      "price": 2799.99,
+      "currency": "ARS",
+      "date": "2026-12-14",
+      "currentSale": {
+        "price": 2799.99,
+        "currency": "ARS",
+        "status": "not_low",
+        "statusRule": "global_php_v5",
+        "historicPrice": null,
+        "saleStart": "2026-12-13T17:00:00Z",
+        "saleEnd": "2027-01-05T07:59:59Z"
       }
     }
   },
